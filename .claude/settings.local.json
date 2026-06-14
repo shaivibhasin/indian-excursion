@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($f = \"C:\\\\Users\\\\AYUSH\\\\Desktop\\\\refrence\\\\refrence.html\"; $lines = \\(Get-Content $f | Measure-Object -Line\\).Lines; Write-Output \"Total lines: $lines\")",
+      "PowerShell(New-Item *)",
+      "PowerShell($f = \"C:\\\\Users\\\\AYUSH\\\\Desktop\\\\refrence\\\\refrence.html\"; $all = Get-Content $f; for\\($i=1489;$i -le 2230;$i++\\){ $len=$all[$i].Length; if\\($len -gt 5000\\){ Write-Output \\(\"Line {0}: {1} chars\" -f \\($i+1\\), $len\\) } })",
+      "PowerShell(Out-File *)",
+      "PowerShell($f = \"C:\\\\Users\\\\AYUSH\\\\Desktop\\\\refrence\\\\refrence.html\"; $raw = [System.IO.File]::ReadAllText\\($f, [System.Text.Encoding]::UTF8\\); $s = $raw.IndexOf\\(\"<style>\"\\); $e = $raw.IndexOf\\(\"</style>\"\\); Write-Output \"style start: $s end: $e\"; $css = $raw.Substring\\($s+7, $e-$s-7\\); [System.IO.File]::WriteAllText\\(\"C:\\\\Users\\\\AYUSH\\\\Desktop\\\\refrence\\\\_tmp\\\\reference_full.css\", $css, \\(New-Object System.Text.UTF8Encoding $false\\)\\); Write-Output \\(\"CSS length: \" + $css.Length\\); Write-Output \\(\"Sample: \" + $css.Substring\\(0,120\\)\\))",
+      "PowerShell(cd \"C:\\\\Users\\\\AYUSH\\\\Desktop\\\\indian-excursion-react\"; if\\(-not \\(Test-Path node_modules\\)\\){ npm install } else { Write-Output \"node_modules present\" })",
+      "PowerShell(npm run *)",
+      "mcp__ide__getDiagnostics",
+      "PowerShell(npx eslint src/pages/Contact.jsx)"
+    ]
+  }
+}

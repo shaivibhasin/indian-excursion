@@ -1,0 +1,1251 @@
+export const TOURS = {
+  // ── CULTURAL & HERITAGE ────────────────────────────────────
+  'heritage-india-tiger-tour': {
+    id: 'heritage-india-tiger-tour',
+    category: 'cultural-heritage',
+    name: 'Heritage India & Tiger Tour',
+    duration: '14 Days / 13 Nights',
+    type: 'Cultural & Wildlife',
+    price: '₹72,000',
+    season: 'Oct – Mar',
+    places: ['New Delhi','Jaipur','Agra','Gwalior','Orchha','Khajuraho','Bandhavgarh','Varanasi'],
+    desc: 'A cultural and wildlife-rich journey through India\'s royal heritage, Mughal architecture, spirituality, ancient temples, and tiger reserves.',
+    highlights: ['Taj Mahal at sunset','Tiger safari in Bandhavgarh','Khajuraho UNESCO temples','Spiritual Varanasi Ganga Aarti','Royal Jaipur Amber Fort','Gwalior Fort & Jai Vilas Palace','Sunrise boat ride on the Ganges','Sarnath Buddhist heritage'],
+    itinerary: [
+      {day:1, title:'Arrival in New Delhi', sub:'Welcome & Transfer', desc:'Arrive in New Delhi and transfer to your luxury hotel. Evening welcome dinner introducing you to the flavours and cultures of the journey ahead.'},
+      {day:2, title:'Delhi Sightseeing', sub:'Old & New Delhi', desc:'Explore iconic Delhi — Chandni Chowk\'s vibrant bazaars, the grand Jama Masjid, the ancient Qutub Minar, majestic India Gate, and the serene Lotus Temple.'},
+      {day:3, title:'Drive to Jaipur', sub:'Pink City Arrival', desc:'Scenic morning drive to Jaipur (280km). Evening at Chokhi Dhani — an immersive Rajasthani cultural village with authentic folk performances and cuisine.'},
+      {day:4, title:'Jaipur Sightseeing', sub:'Forts & Palaces', desc:'Explore Jaipur\'s magnificent Amber Fort with elephant ride, the opulent City Palace, the astronomical wonder of Jantar Mantar, and the iconic Hawa Mahal.'},
+      {day:5, title:'Agra — Taj Mahal', sub:'Eternal Love in Marble', desc:'Drive to Agra. Visit the mighty Agra Fort and experience the ethereal Taj Mahal at sunset — when the marble glows warm gold.'},
+      {day:6, title:'Gwalior', sub:'Fortress City', desc:'Train to Gwalior. Explore the spectacular hilltop Gwalior Fort, the European-inspired Jai Vilas Palace, and the intricate Sas Bahu Temple.'},
+      {day:7, title:'Orchha to Khajuraho', sub:'Medieval Towns', desc:'Travel through Orchha — a hidden gem of cenotaphs, palaces and riverside temples — before continuing to Khajuraho.'},
+      {day:8, title:'Khajuraho Temples', sub:'UNESCO World Heritage', desc:'Full day exploring the extraordinary Khajuraho temple complex — a UNESCO World Heritage site famous for its intricate medieval stone carvings and spiritual art.'},
+      {day:9, title:'Bandhavgarh', sub:'Into Tiger Country', desc:'Drive to Bandhavgarh National Park — one of India\'s finest tiger reserves. Afternoon jungle safari with expert naturalists.'},
+      {day:10, title:'Tiger Safaris', sub:'Morning & Afternoon', desc:'Full day of immersive wildlife — two safaris through the core zone of Bandhavgarh, tracking Bengal tigers and encountering leopards, deer and abundant birdlife.'},
+      {day:11, title:'Journey to Varanasi', sub:'Overnight Train', desc:'Transfer to Katni railway station and board the overnight train to Varanasi — India\'s most sacred city.'},
+      {day:12, title:'Sarnath & Ganga Aarti', sub:'Sacred Evening', desc:'Visit Sarnath where Buddha delivered his first sermon, then witness the breathtaking Ganga Aarti ceremony — fire, chanting, and the sacred river converging.'},
+      {day:13, title:'Varanasi at Dawn', sub:'The Holy Ganges', desc:'Pre-dawn boat ride on the Ganges as the city wakes in ritual — ghats alive with prayers, bathing pilgrims, and the rising sun. Spiritual city tour through narrow lanes.'},
+      {day:14, title:'Departure', sub:'Farewell India', desc:'Transfer to airport or railway station for onward journey. Carry with you memories of tigers, temples, and the timeless soul of India.'}
+    ],
+    faqs: [
+      {q:'What is the best time to visit?', a:'October to March is ideal — pleasant weather across all destinations and excellent tiger sighting opportunities in Bandhavgarh.'},
+      {q:'Are the safaris in shared or private jeeps?', a:'We arrange private jeep safaris for an exclusive wildlife experience. Each jeep seats up to 6 guests with a naturalist guide.'},
+      {q:'What type of accommodation is provided?', a:'A mix of luxury heritage hotels, boutique stays, and comfortable jungle lodges — all hand-selected by our team.'},
+      {q:'Can this tour be customized?', a:'Absolutely. We specialize in tailor-made itineraries. Contact us to adjust duration, add destinations, or upgrade stays.'}
+    ],
+    related: ['discover-india','central-india-tour','kanha-kiplings-country'],
+    bg: ['#2a1408','#140a02']
+  },
+
+  'discover-india': {
+    id: 'discover-india',
+    category: 'cultural-heritage',
+    name: 'Discover India',
+    duration: '16 Days / 15 Nights',
+    type: 'Cultural & Heritage',
+    price: '₹85,000',
+    season: 'Oct – Apr',
+    places: ['New Delhi','Varanasi','Khajuraho','Agra','Ranthambhore','Jaipur','Mumbai','Aurangabad'],
+    desc: 'A sweeping journey across India\'s greatest highlights — sacred Varanasi, the Taj Mahal, tiger reserves, royal Jaipur, colonial Mumbai and the rock-cut wonders of Ajanta & Ellora.',
+    highlights: ['Sacred Varanasi & Ganga Aarti','Taj Mahal at sunrise','Ranthambhore Tiger Reserve safaris','Jaipur heritage & Amber Fort','Elephanta Caves, Mumbai','Ajanta & Ellora UNESCO cave temples','Khajuraho medieval temples','Orchha river palaces'],
+    itinerary: [
+      {day:1, title:'Arrival in New Delhi', sub:'Welcome Transfer', desc:'Arrive in New Delhi. Transfer to hotel, welcome briefing and dinner.'},
+      {day:2, title:'Delhi Sightseeing', sub:'Old & New Delhi', desc:'Explore Chandni Chowk, Jama Masjid, Qutub Minar, India Gate, Humayun\'s Tomb and Lotus Temple.'},
+      {day:3, title:'Fly to Varanasi', sub:'City of Light', desc:'Morning flight to Varanasi. Afternoon exploration of the ancient ghats and evening Ganga Aarti ceremony.'},
+      {day:4, title:'Varanasi & Sarnath', sub:'Spiritual Immersion', desc:'Sunrise boat ride on the Ganges. Afternoon excursion to Sarnath where Buddha gave his first sermon.'},
+      {day:5, title:'To Orchha & Khajuraho', sub:'Medieval Heritage', desc:'Drive through Orchha — a Bundela kingdom frozen in time — then onward to Khajuraho.'},
+      {day:6, title:'Khajuraho Temples', sub:'UNESCO World Heritage', desc:'Full day among the extraordinary sculpted temples of Khajuraho — a masterpiece of medieval Indian art.'},
+      {day:7, title:'Agra — Taj Mahal', sub:'Mughal Grandeur', desc:'Train to Agra. Explore Agra Fort and witness the magical Taj Mahal at sunset.'},
+      {day:8, title:'Drive to Ranthambhore', sub:'Tiger Country', desc:'Morning visit to Fatehpur Sikri — Akbar\'s abandoned Mughal city — then drive to Ranthambhore.'},
+      {day:9, title:'Ranthambhore Safari', sub:'Tigers & Ruins', desc:'Two game drives in Ranthambhore — tigers prowl among ancient fort ruins in one of India\'s most dramatic reserves.'},
+      {day:10, title:'Drive to Jaipur', sub:'Pink City', desc:'Morning safari then drive to Jaipur. Evening folk dinner at Chokhi Dhani.'},
+      {day:11, title:'Jaipur Sightseeing', sub:'Royal Rajasthan', desc:'Amber Fort elephant ride, City Palace, Jantar Mantar, Hawa Mahal and local bazaars.'},
+      {day:12, title:'Fly to Mumbai', sub:'City of Dreams', desc:'Morning flight to Mumbai. Afternoon orientation tour of colonial heritage buildings.'},
+      {day:13, title:'Mumbai & Elephanta', sub:'Island Caves', desc:'Visit Elephanta Island caves — magnificent 5th century rock-cut Shiva sculptures — and Marine Drive sunset.'},
+      {day:14, title:'Fly to Aurangabad', sub:'Deccan Plateau', desc:'Morning flight to Aurangabad. Visit the Bibi Ka Maqbara (Taj of the Deccan) and Daulatabad Fort.'},
+      {day:15, title:'Ajanta & Ellora Caves', sub:'UNESCO Masterpieces', desc:'Full day excursion to the extraordinary cave temples — Ellora\'s rock-cut architecture and Ajanta\'s ancient Buddhist paintings.'},
+      {day:16, title:'Departure', sub:'Farewell India', desc:'Transfer to Aurangabad airport for onward journey home.'}
+    ],
+    faqs: [
+      {q:'How many flights are included?', a:'Internal flights Delhi-Varanasi, Jaipur-Mumbai and Mumbai-Aurangabad are included in the package price.'},
+      {q:'Is this suitable for first-time India travelers?', a:'This is one of our best introductory tours — designed to cover India\'s greatest highlights in a manageable, well-paced itinerary.'},
+      {q:'What is the physical difficulty level?', a:'Moderate. Some walking on uneven surfaces at heritage sites. Suitable for most fitness levels.'},
+      {q:'Can we add extra nights anywhere?', a:'Yes — Varanasi and Rajasthan are popular extensions. We\'ll customize it for you.'}
+    ],
+    related: ['heritage-india-tiger-tour','indian-cultural-heritage-tour','cultural-india-tour'],
+    bg: ['#1a0c04','#0e0602']
+  },
+
+  'central-india-tour': {
+    id: 'central-india-tour',
+    category: 'cultural-heritage',
+    name: 'Central India Tour',
+    duration: '19 Days / 18 Nights',
+    type: 'Heritage & Wildlife',
+    price: '₹95,000',
+    season: 'Oct – Mar',
+    places: ['Delhi','Indore','Mandu','Bhopal','Sanchi','Bhimbetka','Jabalpur','Kanha','Khajuraho','Orchha','Gwalior'],
+    desc: 'An immersive journey through the heart of India — Mandu\'s medieval palaces, Buddhist Sanchi, prehistoric Bhimbetka caves, marble gorges at Bhedaghat, and Kanha\'s tiger forests.',
+    highlights: ['Mandu palace ruins & romance','Buddhist Stupa at Sanchi UNESCO','Prehistoric Bhimbetka rock caves','Kanha National Park tiger safaris','Marble Rocks at Bhedaghat','Khajuraho medieval temple art','Orchha cenotaphs & riverside palaces','Gwalior Fort hilltop citadel'],
+    itinerary: [
+      {day:1, title:'Delhi Arrival', sub:'Welcome Transfer', desc:'Arrive in Delhi, transfer to hotel, welcome dinner.'},
+      {day:2, title:'Delhi Sightseeing', sub:'Capital Icons', desc:'Old Delhi bazaars, Jama Masjid, Qutub Minar, India Gate.'},
+      {day:3, title:'Fly to Indore', sub:'Central India Gateway', desc:'Morning flight to Indore. Explore Rajwada Palace and local cuisine.'},
+      {day:4, title:'Mandu', sub:'City of Joy', desc:'Full day at Mandu — the romantic ruined city of Afghan kings. Jahaz Mahal, Hindola Mahal, Rani Roopmati\'s Pavilion.'},
+      {day:5, title:'Drive to Bhopal', sub:'City of Lakes', desc:'Drive to Bhopal, visit upper and lower lakes, Bharat Bhavan arts centre.'},
+      {day:6, title:'Sanchi & Bhimbetka', sub:'Ancient India', desc:'UNESCO Sanchi Stupa (3rd century BC) then prehistoric Bhimbetka rock shelters with paintings 30,000 years old.'},
+      {day:7, title:'Drive to Jabalpur', sub:'Marble City', desc:'Drive to Jabalpur — gateway to the marble rocks.'},
+      {day:8, title:'Bhedaghat & Dhuandhar', sub:'Marble Gorge', desc:'Boat ride through the stunning white marble gorge of Bhedaghat and the thundering Dhuandhar waterfall.'},
+      {day:9, title:'Drive to Kanha', sub:'Into the Jungle', desc:'Drive through forest roads to Kanha National Park. Check in and evening safari.'},
+      {day:10, title:'Kanha Safari', sub:'Morning & Evening', desc:'Two safaris in Kanha — India\'s finest tiger reserve, inspiration for Kipling\'s Jungle Book.'},
+      {day:11, title:'Kanha Safari Day 2', sub:'Deep Core Zone', desc:'Full day in Kanha — searching for tigers, barasingha (rare swamp deer), leopards and wild dogs.'},
+      {day:12, title:'Drive to Khajuraho', sub:'Temple Country', desc:'Long drive through Central India landscapes to Khajuraho.'},
+      {day:13, title:'Khajuraho Temples', sub:'UNESCO Heritage', desc:'Full day exploring the astonishing medieval temple complex of Khajuraho.'},
+      {day:14, title:'To Orchha', sub:'Bundela Kingdom', desc:'Drive to Orchha — an exquisite forgotten medieval town of temples and cenotaphs.'},
+      {day:15, title:'Orchha & Gwalior', sub:'Fortress & Palace', desc:'Morning in Orchha, afternoon drive to Gwalior.'},
+      {day:16, title:'Gwalior', sub:'Fortress City', desc:'Gwalior Fort, Jai Vilas Palace, Sas Bahu Temple.'},
+      {day:17, title:'Train to Delhi', sub:'Return Journey', desc:'Train journey from Gwalior to Delhi.'},
+      {day:18, title:'Delhi at Leisure', sub:'Final Day', desc:'Free day in Delhi for shopping or optional sightseeing.'},
+      {day:19, title:'Departure', sub:'Farewell', desc:'Transfer to international airport.'}
+    ],
+    faqs: [
+      {q:'Is Kanha accessible year round?', a:'Kanha is open from October 15 to June 30. Best tiger sightings are November to May.'},
+      {q:'What is the road condition on Central India routes?', a:'Main highways are good. Some forest roads can be rough — comfortable vehicles with experienced drivers are used throughout.'},
+      {q:'How many safaris are included in Kanha?', a:'Three safaris (two days) are included. Additional safaris can be arranged on request.'},
+      {q:'Can this be done in reverse — starting from Gwalior?', a:'Yes, the itinerary can be reversed to suit flight connections.'}
+    ],
+    related: ['heritage-india-tiger-tour','kanha-kiplings-country','tiger-tour-kanha-bandhavgarh'],
+    bg: ['#0a1a08','#050e04']
+  },
+
+  'indian-cultural-heritage-tour': {
+    id: 'indian-cultural-heritage-tour',
+    category: 'cultural-heritage',
+    name: 'Indian Cultural Heritage Tour',
+    duration: '28 Days / 27 Nights',
+    type: 'Grand Cultural Journey',
+    price: '₹1,50,000',
+    season: 'Oct – Mar',
+    places: ['Delhi','Jaipur','Agra','Khajuraho','Bandhavgarh','Varanasi','Darjeeling','Gangtok','Kolkata','Puri','Mumbai'],
+    desc: 'An epic grand tour of India spanning royal Rajasthan, Mughal heritage, tiger safaris, the Himalayas of Darjeeling and Sikkim, colonial Kolkata, the sacred shore of Puri, and vibrant Mumbai.',
+    highlights: ['Taj Mahal & Agra Fort','Amber Fort & Jaipur royal circuit','Khajuraho UNESCO temples','Bandhavgarh tiger safaris','Varanasi at dawn on the Ganges','Darjeeling tea gardens & mountain views','Gangtok monastery trails','Kolkata colonial heritage','Puri Jagannath Temple & beaches','Mumbai film & heritage tour'],
+    itinerary: [
+      {day:1, title:'Delhi Arrival', sub:'Welcome Transfer', desc:'Arrive in Delhi, luxury hotel check-in, welcome dinner.'},
+      {day:2, title:'Old Delhi', sub:'Mughal Capital', desc:'Chandni Chowk, Jama Masjid, Red Fort, rickshaw ride.'},
+      {day:3, title:'New Delhi', sub:'Imperial City', desc:'Qutub Minar, Humayun\'s Tomb, India Gate, Lotus Temple.'},
+      {day:4, title:'Drive to Jaipur', sub:'Pink City', desc:'Scenic drive to Jaipur. Evening at Chokhi Dhani.'},
+      {day:5, title:'Jaipur', sub:'Forts & Markets', desc:'Amber Fort, City Palace, Jantar Mantar, Hawa Mahal, gem markets.'},
+      {day:6, title:'Drive to Agra', sub:'Mughal Empire', desc:'Drive to Agra. Agra Fort and Taj Mahal at sunset.'},
+      {day:7, title:'Taj Mahal & Fatehpur Sikri', sub:'UNESCO Sites', desc:'Sunrise Taj Mahal, then Fatehpur Sikri — Akbar\'s abandoned red sandstone capital.'},
+      {day:8, title:'Train to Khajuraho', sub:'Medieval Temples', desc:'Train journey to Khajuraho.'},
+      {day:9, title:'Khajuraho', sub:'UNESCO Heritage', desc:'Full day temple exploration.'},
+      {day:10, title:'To Bandhavgarh', sub:'Tiger Reserve', desc:'Drive to Bandhavgarh. Afternoon safari.'},
+      {day:11, title:'Bandhavgarh', sub:'Tiger Safaris', desc:'Two full safaris in peak tiger territory.'},
+      {day:12, title:'Train to Varanasi', sub:'Sacred Journey', desc:'Train from Katni to Varanasi.'},
+      {day:13, title:'Varanasi & Sarnath', sub:'Spiritual Immersion', desc:'Ganga Aarti, ghats, Sarnath Buddhist complex.'},
+      {day:14, title:'Varanasi at Dawn', sub:'Sacred River', desc:'Sunrise boat ride on the Ganges.'},
+      {day:15, title:'Fly to Kolkata', sub:'City of Joy', desc:'Flight to Kolkata. Victoria Memorial, Howrah Bridge.'},
+      {day:16, title:'Kolkata Heritage', sub:'Colonial Capital', desc:'Indian Museum, Park Street, Kumartuli potters\' quarter.'},
+      {day:17, title:'Fly to Bagdogra', sub:'Himalayan Foothills', desc:'Flight to Bagdogra. Drive up to Darjeeling.'},
+      {day:18, title:'Darjeeling', sub:'Queen of Hills', desc:'Tiger Hill sunrise, tea garden visit, toy train ride.'},
+      {day:19, title:'Drive to Gangtok', sub:'Sikkim Capital', desc:'Drive through mountain roads to Gangtok, Sikkim.'},
+      {day:20, title:'Gangtok', sub:'Monastery & Markets', desc:'Rumtek Monastery, Namgyal Institute, MG Marg.'},
+      {day:21, title:'Return to Bagdogra', sub:'Plains Return', desc:'Drive down to Bagdogra. Fly to Kolkata.'},
+      {day:22, title:'Fly to Bhubaneswar', sub:'Temple City', desc:'Flight to Bhubaneswar. Lingaraj Temple, Mukteswar Temple.'},
+      {day:23, title:'Puri', sub:'Sacred Shore', desc:'Jagannath Temple, Puri beach, Konark Sun Temple.'},
+      {day:24, title:'Fly to Mumbai', sub:'Maximum City', desc:'Flight to Mumbai. Gateway of India, Colaba Causeway.'},
+      {day:25, title:'Mumbai Heritage', sub:'Colonial Grandeur', desc:'CST station, Elephanta Caves, Marine Drive, Bollywood neighbourhood.'},
+      {day:26, title:'Mumbai Excursion', sub:'City Life', desc:'Dharavi, Dhobi Ghat, Juhu Beach, Crawford Market.'},
+      {day:27, title:'Free Day Mumbai', sub:'Shopping & Leisure', desc:'Final shopping, leisure, farewell dinner.'},
+      {day:28, title:'Departure', sub:'International Flight', desc:'Transfer to Mumbai international airport.'}
+    ],
+    faqs: [
+      {q:'Is this a fixed departure group tour?', a:'This is primarily a private tour crafted for individuals, families or small groups. We can also create scheduled group departures on request.'},
+      {q:'How many internal flights are included?', a:'Multiple internal flights are included: Delhi-Kolkata, Kolkata-Bagdogra, Bagdogra-Kolkata, Kolkata-Bhubaneswar, Bhubaneswar-Mumbai.'},
+      {q:'Is 28 days too long for most travelers?', a:'This grand tour suits travelers who want to experience India comprehensively. It can be shortened by removing sections — ask us for a custom version.'},
+      {q:'What vaccinations are recommended?', a:'Hepatitis A, Typhoid, and standard travel vaccinations. Consult your physician 6-8 weeks before travel.'}
+    ],
+    related: ['discover-india','heritage-india-tiger-tour','cultural-india-tour'],
+    bg: ['#1a0a06','#0e0502']
+  },
+
+  'cultural-india-tour': {
+    id: 'cultural-india-tour',
+    category: 'cultural-heritage',
+    name: 'Cultural India Tour',
+    duration: '18 Days / 17 Nights',
+    type: 'Heritage & History',
+    price: '₹88,000',
+    season: 'Oct – Mar',
+    places: ['Delhi','Jaipur','Agra','Gwalior','Khajuraho','Bandhavgarh','Varanasi','Allahabad','Lucknow'],
+    desc: 'Journey through the heartland of Indian civilization — from Mughal grandeur and Rajput heritage to medieval temple art, tiger safaris, the sacred Ganges, and Nawabi Lucknow.',
+    highlights: ['Delhi monuments & bazaars','Jaipur Amber Fort & City Palace','Taj Mahal at sunrise','Gwalior Fort hilltop citadel','Khajuraho UNESCO temples','Bandhavgarh tiger safaris','Varanasi Ganga Aarti','Allahabad Sangam confluence','Lucknow Nawabi heritage & cuisine'],
+    itinerary: [
+      {day:1, title:'Delhi Arrival', sub:'Welcome', desc:'Arrive Delhi, hotel transfer, welcome dinner.'},
+      {day:2, title:'Old & New Delhi', sub:'Capital Sightseeing', desc:'Chandni Chowk, Red Fort, Jama Masjid, Qutub Minar, India Gate.'},
+      {day:3, title:'Jaipur Drive', sub:'Pink City', desc:'Drive to Jaipur. Chokhi Dhani evening.'},
+      {day:4, title:'Jaipur', sub:'Royal Circuit', desc:'Amber Fort, City Palace, Jantar Mantar, Hawa Mahal.'},
+      {day:5, title:'Agra', sub:'Taj Mahal', desc:'Drive to Agra. Agra Fort, Taj Mahal at sunset.'},
+      {day:6, title:'Gwalior', sub:'Fortress City', desc:'Train to Gwalior. Fort, Jai Vilas Palace, temples.'},
+      {day:7, title:'To Khajuraho', sub:'Via Orchha', desc:'Drive through Orchha to Khajuraho.'},
+      {day:8, title:'Khajuraho Temples', sub:'UNESCO Art', desc:'Full day temple exploration.'},
+      {day:9, title:'Bandhavgarh', sub:'Tiger Reserve', desc:'Drive. Evening safari.'},
+      {day:10, title:'Tiger Safaris', sub:'Wildlife', desc:'Two safaris in Bandhavgarh core zone.'},
+      {day:11, title:'Train to Varanasi', sub:'Sacred City', desc:'Train from Katni to Varanasi.'},
+      {day:12, title:'Varanasi', sub:'Ghat & Aarti', desc:'Ganga Aarti ceremony, ghats exploration.'},
+      {day:13, title:'Varanasi at Dawn', sub:'Sacred Dawn', desc:'Sunrise boat ride, Sarnath excursion.'},
+      {day:14, title:'Allahabad', sub:'Sangam', desc:'Drive to Allahabad. Sacred Sangam — confluence of Ganga, Yamuna & Saraswati. Anand Bhavan.'},
+      {day:15, title:'Allahabad Heritage', sub:'Colonial & Sacred', desc:'Allahabad Fort, Hanuman Temple, Khusro Bagh.'},
+      {day:16, title:'Lucknow', sub:'City of Nawabs', desc:'Drive to Lucknow. Bara Imambara, Bhool Bhulaiyaa, Rumi Darwaza.'},
+      {day:17, title:'Lucknow Culture', sub:'Nawabi Heritage', desc:'Residency ruins, Chota Imambara, tasting authentic Awadhi cuisine — biryani, galouti kebabs.'},
+      {day:18, title:'Departure', sub:'Flight Home', desc:'Transfer to Lucknow airport for departure.'}
+    ],
+    faqs: [
+      {q:'What makes Lucknow special on this itinerary?', a:'Lucknow represents the refined Nawabi culture of Awadh — distinct architecture, poetry, and India\'s finest cuisine. It adds a unique flavour absent from most India tours.'},
+      {q:'Is the Sangam at Allahabad open to visitors?', a:'Yes, the Sangam is accessible year-round by boat. During Kumbh Mela years it\'s especially spectacular.'},
+      {q:'How tiring is this itinerary?', a:'There is a fair amount of travel — we pace it well with rest days. Suitable for moderately active travelers.'},
+      {q:'Are meals included?', a:'Breakfasts daily, selected lunches and dinners at authentic local restaurants are included.'}
+    ],
+    related: ['discover-india','heritage-india-tiger-tour','buddhas-footsteps'],
+    bg: ['#1c1004','#0e0802']
+  },
+
+  'colorful-gujarat': {
+    id: 'colorful-gujarat',
+    category: 'cultural-heritage',
+    name: 'Colorful Gujarat',
+    duration: '13 Days / 12 Nights',
+    type: 'Cultural & Heritage',
+    price: '₹65,000',
+    season: 'Oct – Mar',
+    places: ['Ahmedabad','Bhuj','Mandvi','Rajkot','Somnath','Diu','Gir National Park','Bhavnagar','Patan','Modhera'],
+    desc: 'Discover Gujarat\'s extraordinary palette — the White Rann of Kutch, Asiatic lions at Gir, the sacred shore of Somnath, colonial Diu beaches, and the geometric marvels of ancient stepwells.',
+    highlights: ['White Rann of Kutch night camping','Gir National Park Asiatic lion safari','Somnath temple on the Arabian Sea','Diu island beaches & Portuguese forts','Patan Rani ki Vav UNESCO stepwell','Modhera Sun Temple','Bhuj tribal crafts & textiles','Ahmedabad UNESCO World Heritage City'],
+    itinerary: [
+      {day:1, title:'Ahmedabad', sub:'UNESCO City Arrival', desc:'Arrive in Ahmedabad — India\'s first UNESCO World Heritage City. Evening walk through the Old City.'},
+      {day:2, title:'Ahmedabad Sightseeing', sub:'Heritage Pols', desc:'Sabarmati Ashram (Gandhi\'s home), Sidi Saiyyed mosque, old city pol houses, evening Garba if in season.'},
+      {day:3, title:'Drive to Bhuj', sub:'Kutch Gateway', desc:'Drive to Bhuj — gateway to the Kutch desert region. Local craft village visit.'},
+      {day:4, title:'White Rann of Kutch', sub:'Salt Desert', desc:'Visit the extraordinary White Rann — a vast salt desert. Sunset over the white plains, cultural performances at Rann Utsav camp.'},
+      {day:5, title:'Mandvi Beach', sub:'Shipbuilding & Sea', desc:'Visit Mandvi — where wooden ships are still hand-built on the beach. Fort and royal beach palace.'},
+      {day:6, title:'Rajkot', sub:'Saurashtra Capital', desc:'Drive to Rajkot. Watson Museum, Kaba Gandhi no Delo (Gandhi\'s childhood home).'},
+      {day:7, title:'Somnath', sub:'Sacred Temple', desc:'Drive to Somnath. The ancient Jyotirlinga temple on the Arabian Sea — one of Hinduism\'s holiest shrines.'},
+      {day:8, title:'Diu', sub:'Portuguese Island', desc:'Explore Diu — a former Portuguese colony. St. Paul\'s Church, Diu Fort, pristine Nagoa Beach.'},
+      {day:9, title:'Drive to Gir', sub:'Lion Country', desc:'Drive to Gir National Park — the world\'s only wild habitat of the Asiatic lion.'},
+      {day:10, title:'Gir Safari', sub:'Asiatic Lions', desc:'Morning and evening safaris at Gir — tracking the majestic Asiatic lion alongside leopards and sambar deer.'},
+      {day:11, title:'Bhavnagar', sub:'Palitana Temples', desc:'Drive to Bhavnagar. Excursion to Palitana — 863 Jain temples atop Shatrunjaya Hill (a spiritual marvel).'},
+      {day:12, title:'Patan & Modhera', sub:'Ancient Wonders', desc:'UNESCO Rani ki Vav (Queen\'s stepwell) in Patan — the most beautiful stepwell in India. Modhera Sun Temple built in 1026 CE.'},
+      {day:13, title:'Return to Ahmedabad & Departure', sub:'Farewell', desc:'Drive to Ahmedabad airport for departure flights.'}
+    ],
+    faqs: [
+      {q:'When is the Rann Utsav festival?', a:'Rann Utsav runs from November to February — a wonderful time to visit with cultural performances and special camps at the White Rann.'},
+      {q:'Are Asiatic lion sightings guaranteed?', a:'Gir has the highest lion density in India and sightings are very common, though wildlife sightings can never be fully guaranteed.'},
+      {q:'Is Diu a dry island?', a:'Diu is a Union Territory where alcohol is legal (unlike neighbouring Gujarat). Many visitors enjoy this aspect.'},
+      {q:'What crafts can we buy in Kutch?', a:'Kutch is famous for Ajrakh block printing, Rabari embroidery, Rogan art, and Bandhani tie-dye — all available directly from artisans.'}
+    ],
+    related: ['cultural-india-tour','discover-india','buddhas-footsteps'],
+    bg: ['#1e1206','#0e0902']
+  },
+
+  'buddhas-footsteps': {
+    id: 'buddhas-footsteps',
+    category: 'cultural-heritage',
+    name: "Buddha's Footsteps",
+    duration: '14 Days / 13 Nights',
+    type: 'Spiritual Pilgrimage',
+    price: '₹70,000',
+    season: 'Oct – Mar',
+    places: ['Delhi','Varanasi','Bodhgaya','Patna','Lumbini','Kushinagar','Sravasti','Lucknow'],
+    desc: 'A deeply moving pilgrimage following the life journey of Siddhartha Gautama — from his birthplace in Lumbini to the Bodhi Tree in Bodhgaya, the first sermon in Sarnath, and Mahaparinirvana at Kushinagar.',
+    highlights: ['Bodh Gaya — Enlightenment site','Sarnath — First Sermon site','Lumbini Nepal — Buddha\'s Birthplace','Kushinagar — Mahaparinirvana site','Sravasti — Jetavana Monastery','Varanasi Ganga Aarti & ghats','Rajgir & Nalanda ancient university','Morning meditation sessions'],
+    itinerary: [
+      {day:1, title:'Delhi Arrival', sub:'Welcome', desc:'Arrive Delhi, hotel check-in, orientation dinner.'},
+      {day:2, title:'Delhi Sightseeing', sub:'Capital Icons', desc:'Qutub Minar, Humayun\'s Tomb, India Gate, optional visit to Ashoka pillar.'},
+      {day:3, title:'Fly to Varanasi', sub:'Sacred City', desc:'Flight to Varanasi. Arrival, ghats and Ganga Aarti at Dashashwamedh Ghat.'},
+      {day:4, title:'Sarnath', sub:'First Sermon', desc:'Visit Dhamek Stupa — where Buddha delivered his first sermon after enlightenment. Sarnath Museum with Ashoka\'s Lion Capital.'},
+      {day:5, title:'Drive to Bodhgaya', sub:'The Enlightenment', desc:'Drive to Bodhgaya — the most sacred Buddhist site, where Siddhartha attained enlightenment under the Bodhi Tree.'},
+      {day:6, title:'Bodhgaya', sub:'Bodhi Tree & Mahabodhi', desc:'Morning meditation under the Bodhi Tree. Mahabodhi Temple (UNESCO), international monastery complex.'},
+      {day:7, title:'Rajgir & Nalanda', sub:'Ancient Knowledge', desc:'Rajgir — where Buddha spent many monsoon retreats. Nalanda — the ancient university that taught 10,000 students from across Asia.'},
+      {day:8, title:'Patna', sub:'Pataliputra Capital', desc:'Drive to Patna. Patna Museum (Buddha relics), Golghar granary, Bihar state heritage sites.'},
+      {day:9, title:'Drive to Lumbini', sub:'Nepal Border', desc:'Drive to Lumbini, Nepal — birthplace of Prince Siddhartha. Cross border formalities included.'},
+      {day:10, title:'Lumbini', sub:'Sacred Garden', desc:'Maya Devi Temple marking the exact birth spot, Ashoka Pillar, sacred pond, and international monastery zone.'},
+      {day:11, title:'Kushinagar', sub:'Mahaparinirvana', desc:'Drive to Kushinagar — where Buddha passed into Mahaparinirvana. Mahaparinirvana Temple and Rambhar Stupa.'},
+      {day:12, title:'Sravasti', sub:'Jetavana Monastery', desc:'Sravasti — where Buddha spent 25 rainy seasons teaching. Ruins of Jetavana Monastery and Anathapindika\'s gift.'},
+      {day:13, title:'Lucknow', sub:'Nawabi City', desc:'Drive to Lucknow. Bara Imambara, evening at leisure.'},
+      {day:14, title:'Departure', sub:'Farewell', desc:'Transfer to Lucknow airport for departure.'}
+    ],
+    faqs: [
+      {q:'Is this tour suitable for non-Buddhists?', a:'Absolutely. The Buddhist circuit is profoundly moving for anyone with an interest in history, philosophy, or spiritual traditions.'},
+      {q:'Do we need a visa for Nepal/Lumbini?', a:'Indian nationals do not require a visa. Other nationalities receive a visa on arrival at the Nepal border.'},
+      {q:'Are meditation sessions guided?', a:'Yes, we arrange guided morning meditation sessions at key pilgrimage sites with qualified practitioners.'},
+      {q:'What is the best time for this pilgrimage?', a:'October to March offers ideal conditions — cool and dry across all destinations.'}
+    ],
+    related: ['cultural-india-tour','discover-india','indian-cultural-heritage-tour'],
+    bg: ['#1a1404','#0e0a02']
+  },
+
+  // ── WILDLIFE ────────────────────────────────────────────────
+  'best-of-india-wildlife-tour': {
+    id: 'best-of-india-wildlife-tour',
+    category: 'wildlife',
+    name: 'Best of India Wildlife Tour',
+    duration: '25 Days / 24 Nights',
+    type: 'Grand Wildlife Circuit',
+    price: '₹1,40,000',
+    season: 'Oct – Apr',
+    places: ['Delhi','Jaipur','Ranthambhore','Bharatpur','Agra','Khajuraho','Bandhavgarh','Kanha','Varanasi','Kolkata','Kaziranga'],
+    desc: 'India\'s ultimate wildlife journey — tigers, rhinos, elephants, birds and more across eight iconic reserves and destinations spanning the subcontinent.',
+    highlights: ['Tigers at Ranthambhore & Bandhavgarh','One-horned rhinos at Kaziranga','Kanha National Park safaris','Keoladeo bird sanctuary Bharatpur','Elephant rides in Kaziranga','Taj Mahal & Khajuraho','Varanasi Ganga Aarti','Kolkata colonial heritage'],
+    itinerary: [
+      {day:1, title:'Delhi Arrival', sub:'Welcome', desc:'Arrive Delhi, hotel transfer.'},
+      {day:2, title:'Delhi Sightseeing', sub:'Capital Icons', desc:'Red Fort, Jama Masjid, Qutub Minar, India Gate.'},
+      {day:3, title:'Jaipur', sub:'Pink City', desc:'Drive to Jaipur. Amber Fort, City Palace.'},
+      {day:4, title:'Jaipur', sub:'Markets & Heritage', desc:'Jantar Mantar, Hawa Mahal, gem and textile markets.'},
+      {day:5, title:'Ranthambhore', sub:'First Safari', desc:'Drive to Ranthambhore. Afternoon tiger safari.'},
+      {day:6, title:'Ranthambhore', sub:'Tiger Safaris', desc:'Two safaris — tigers among Mughal ruins.'},
+      {day:7, title:'Bharatpur', sub:'Bird Sanctuary', desc:'Drive to Keoladeo Ghana Bird Sanctuary — UNESCO site with 380+ species.'},
+      {day:8, title:'Agra', sub:'Taj Mahal', desc:'Drive to Agra. Taj Mahal and Agra Fort.'},
+      {day:9, title:'Fatehpur Sikri & Khajuraho', sub:'Heritage Drive', desc:'Visit Fatehpur Sikri then train to Khajuraho.'},
+      {day:10, title:'Khajuraho', sub:'Temple Art', desc:'UNESCO temple complex exploration.'},
+      {day:11, title:'Bandhavgarh', sub:'Tiger Reserve', desc:'Drive to Bandhavgarh. Evening safari.'},
+      {day:12, title:'Bandhavgarh', sub:'Core Zone Safaris', desc:'Two safaris in highest tiger density reserve in India.'},
+      {day:13, title:'Kanha', sub:'Jungle Book Country', desc:'Drive to Kanha National Park.'},
+      {day:14, title:'Kanha Safari Day 1', sub:'Tigers & Barasingha', desc:'Morning and evening safaris — tigers, leopards, barasingha deer.'},
+      {day:15, title:'Kanha Safari Day 2', sub:'Deeper Forest', desc:'Full day in Kanha core zone. Elephant safari option.'},
+      {day:16, title:'Varanasi', sub:'Sacred City', desc:'Train to Varanasi. Evening Ganga Aarti.'},
+      {day:17, title:'Varanasi at Dawn', sub:'Sunrise on Ganges', desc:'Sunrise boat ride, Sarnath Buddhist site.'},
+      {day:18, title:'Fly to Kolkata', sub:'City of Joy', desc:'Flight to Kolkata. Victoria Memorial, Howrah Bridge.'},
+      {day:19, title:'Kolkata', sub:'Heritage Tour', desc:'Indian Museum, colonial architecture, Kumartuli.'},
+      {day:20, title:'Fly to Guwahati', sub:'Northeast India', desc:'Flight to Guwahati. Drive to Kaziranga.'},
+      {day:21, title:'Kaziranga Safari', sub:'One-Horned Rhinos', desc:'Morning elephant safari — intimate rhino encounters in the tall grass.'},
+      {day:22, title:'Kaziranga', sub:'Jeep Safaris', desc:'Jeep safaris through all three ranges. Also: wild buffalo, elephants, tigers.'},
+      {day:23, title:'Kaziranga', sub:'Bird Watching', desc:'Morning walk and bird watching session.'},
+      {day:24, title:'Return to Guwahati', sub:'Brahmaputra', desc:'Drive back to Guwahati. Evening by the mighty Brahmaputra river.'},
+      {day:25, title:'Departure', sub:'Fly Home', desc:'Flight from Guwahati for onward connections.'}
+    ],
+    faqs: [
+      {q:'How many tiger reserves do we visit?', a:'Three prime reserves — Ranthambhore, Bandhavgarh, and Kanha — plus Kaziranga for rhinos.'},
+      {q:'Is Kaziranga accessible year round?', a:'Kaziranga is closed during monsoon (June–September). Best visited October to April.'},
+      {q:'Are elephant safaris safe?', a:'Yes, elephant safaris are carefully managed with trained mahouts. They provide a unique perspective for rhino watching.'},
+      {q:'What is the minimum group size?', a:'This tour runs from solo travelers to large groups. Pricing adjusts by group size.'}
+    ],
+    related: ['rajasthan-wildlife-tour','tiger-tour-kanha-bandhavgarh','birding-and-tigers-tour'],
+    bg: ['#0a1a06','#050e03']
+  },
+
+  'rajasthan-wildlife-tour': {
+    id: 'rajasthan-wildlife-tour',
+    category: 'wildlife',
+    name: 'Rajasthan Wildlife Tour',
+    duration: '13 Days / 12 Nights',
+    type: 'Wildlife & Heritage',
+    price: '₹68,000',
+    season: 'Oct – Apr',
+    places: ['Delhi','Sariska','Jaipur','Ranthambhore','Bharatpur','Agra'],
+    desc: 'Rajasthan\'s wild side — from the tiger forests of Sariska and Ranthambhore to the bird paradise of Bharatpur, combined with the Pink City\'s royal heritage and the eternal Taj Mahal.',
+    highlights: ['Sariska Tiger Reserve safaris','Ranthambhore tiger spotting','Keoladeo Bird Sanctuary Bharatpur','Taj Mahal & Agra Fort','Jaipur Amber Fort & City Palace','Rajasthani cultural performances','Jeep safaris with expert naturalists','Fatehpur Sikri UNESCO site'],
+    itinerary: [
+      {day:1, title:'Delhi Arrival', sub:'Welcome Transfer', desc:'Arrive Delhi, hotel check-in, welcome dinner.'},
+      {day:2, title:'Delhi Sightseeing', sub:'Capital Icons', desc:'Red Fort, Jama Masjid, Qutub Minar, Humayun\'s Tomb.'},
+      {day:3, title:'Sariska Tiger Reserve', sub:'Aravalli Forests', desc:'Drive to Sariska. Evening safari in the Aravalli hills.'},
+      {day:4, title:'Sariska Safari', sub:'Tigers & Heritage', desc:'Morning safari. Afternoon visit to Neemrana Fort or Bhangarh ruins.'},
+      {day:5, title:'Jaipur', sub:'Pink City', desc:'Drive to Jaipur. Chokhi Dhani folk evening.'},
+      {day:6, title:'Jaipur Heritage', sub:'Forts & Palaces', desc:'Amber Fort, City Palace, Jantar Mantar, Hawa Mahal.'},
+      {day:7, title:'Ranthambhore', sub:'Tiger Country', desc:'Drive to Ranthambhore. Afternoon safari.'},
+      {day:8, title:'Ranthambhore Safaris', sub:'Tigers & Mughal Ruins', desc:'Two safaris in Ranthambhore — dramatic tiger encounters among ancient fort ruins.'},
+      {day:9, title:'Bharatpur Bird Sanctuary', sub:'Keoladeo Ghana', desc:'Drive to Bharatpur. Cycling through the UNESCO bird sanctuary.'},
+      {day:10, title:'Bharatpur', sub:'Bird Watching', desc:'Full day birding — cranes, storks, eagles, and wintering migratory species.'},
+      {day:11, title:'Agra', sub:'Taj Mahal', desc:'Drive to Agra. Taj Mahal at sunset, Agra Fort.'},
+      {day:12, title:'Fatehpur Sikri', sub:'Mughal Capital', desc:'Visit Akbar\'s abandoned red sandstone capital. Drive back to Delhi.'},
+      {day:13, title:'Delhi Departure', sub:'Farewell', desc:'Transfer to international airport.'}
+    ],
+    faqs: [
+      {q:'What is the tiger sighting success rate at Ranthambhore?', a:'Ranthambhore has one of the highest tiger sighting rates in India — approximately 80-85% on a 2-day visit.'},
+      {q:'Are bicycles included at Bharatpur?', a:'Yes, bicycle or rickshaw hire within Keoladeo Ghana sanctuary is included.'},
+      {q:'What birds can we see at Bharatpur?', a:'Over 380 species including painted storks, herons, sarus cranes, and in winter — rare Siberian cranes.'},
+      {q:'Is this tour suitable for children?', a:'Yes, very suitable for families. Safaris are exciting for all ages.'}
+    ],
+    related: ['best-of-india-wildlife-tour','birding-and-tigers-tour','tiger-tour-kanha-bandhavgarh'],
+    bg: ['#1a1006','#0e0802']
+  },
+
+  'tiger-tour-kanha-bandhavgarh': {
+    id: 'tiger-tour-kanha-bandhavgarh',
+    category: 'wildlife',
+    name: 'Tiger Tour — Kanha & Bandhavgarh',
+    duration: '11 Days / 10 Nights',
+    type: 'Wildlife Safari',
+    price: '₹58,000',
+    season: 'Oct – Jun',
+    places: ['Delhi','Agra','Bhedaghat','Kanha','Bandhavgarh','Khajuraho'],
+    desc: 'India\'s most tiger-rich double safari — luxury jungle lodges, exclusive jeep safaris in Kanha and Bandhavgarh, the marble gorge at Bhedaghat, and a final cultural flourish at Khajuraho.',
+    highlights: ['Kanha National Park multi-day safaris','Bandhavgarh — highest tiger density','Marble Rocks at Bhedaghat','Taj Mahal visit','Luxury jungle resort stays','Elephant safaris','Expert naturalist guides','Khajuraho temple complex'],
+    itinerary: [
+      {day:1, title:'Delhi Arrival', sub:'Welcome', desc:'Arrive Delhi, transfer to hotel.'},
+      {day:2, title:'Agra', sub:'Taj Mahal', desc:'Drive to Agra. Taj Mahal and Agra Fort.'},
+      {day:3, title:'Drive to Jabalpur', sub:'Central India', desc:'Long drive to Jabalpur. En route visit Orchha.'},
+      {day:4, title:'Bhedaghat', sub:'Marble Gorge', desc:'Boat ride through the spectacular marble gorge and Dhuandhar waterfall. Drive to Kanha.'},
+      {day:5, title:'Kanha Safari Day 1', sub:'Jungle Book Country', desc:'Morning and evening safaris. Look for tigers, leopards, barasingha, wild dog.'},
+      {day:6, title:'Kanha Safari Day 2', sub:'Core Zone', desc:'Deep safari in Kanha\'s core zone with expert naturalist.'},
+      {day:7, title:'Drive to Bandhavgarh', sub:'Tiger Reserve', desc:'Drive to Bandhavgarh. Afternoon safari.'},
+      {day:8, title:'Bandhavgarh Safari Day 1', sub:'Tiger Territory', desc:'Two safaris in the highest tiger density reserve in India.'},
+      {day:9, title:'Bandhavgarh Safari Day 2', sub:'Deep Jungle', desc:'Full day safari. Ancient fort ruins exploration on elephant.'},
+      {day:10, title:'Drive to Khajuraho', sub:'Temple Country', desc:'Drive to Khajuraho. Afternoon temple exploration.'},
+      {day:11, title:'Departure', sub:'Flight from Khajuraho', desc:'Morning light & sound show if available. Flight from Khajuraho to Delhi/Mumbai.'}
+    ],
+    faqs: [
+      {q:'Which park is better — Kanha or Bandhavgarh?', a:'Both are exceptional. Kanha offers a larger, more open landscape with superb barasingha. Bandhavgarh has denser tiger population and dramatic fort ruins.'},
+      {q:'What are the accommodation options?', a:'We use luxury jungle lodges within or adjacent to the park — Singinawa (Kanha) or Kings Lodge (Bandhavgarh) level properties.'},
+      {q:'How many safaris total?', a:'Six safaris across both parks — three in Kanha, three in Bandhavgarh.'},
+      {q:'Is Khajuraho easy to fly from?', a:'Yes — Khajuraho has a well-connected airport with daily flights to Delhi, Varanasi, and Mumbai.'}
+    ],
+    related: ['kanha-kiplings-country','best-of-india-wildlife-tour','central-india-tour'],
+    bg: ['#081606','#040e03']
+  },
+
+  'kanha-kiplings-country': {
+    id: 'kanha-kiplings-country',
+    category: 'wildlife',
+    name: "Kanha — Kipling's Country",
+    duration: '7 Days / 6 Nights',
+    type: 'Wildlife Safari',
+    price: '₹35,000',
+    season: 'Oct – Jun',
+    places: ['Jabalpur','Bhedaghat','Kanha National Park'],
+    desc: 'An intimate, unhurried deep-dive into Kanha — the forest that inspired Kipling\'s Jungle Book. Multiple safaris, nature walks, wildlife talks and luxury jungle lodge comfort.',
+    highlights: ['Multiple Kanha safaris — core & buffer zones','Expert naturalist guides','Barasingha hard-ground swamp deer','Marble Rocks at Bhedaghat','Evening wildlife talks & star gazing','Luxury jungle lodge stay','Bird watching sessions','Village safari & local culture'],
+    itinerary: [
+      {day:1, title:'Fly to Jabalpur', sub:'Arrival', desc:'Fly to Jabalpur. Transfer to Kanha area lodge (4 hours). Welcome dinner.'},
+      {day:2, title:'Bhedaghat & First Safari', sub:'Marble Gorge & Jungle', desc:'Morning marble gorge boat ride. Afternoon first Kanha safari.'},
+      {day:3, title:'Kanha Full Day', sub:'Morning & Evening Safaris', desc:'Two safaris in Kanha core zone. Expert naturalist explains jungle ecology, tiger tracking methods.'},
+      {day:4, title:'Kanha Deep Safari', sub:'Exclusive Zone', desc:'Pre-dawn start for exclusive zone jeep safari. Afternoon buffer zone exploration.'},
+      {day:5, title:'Nature Walk & Safari', sub:'Dawn Walk', desc:'Guided nature walk at dawn, bird watching. Evening safari.'},
+      {day:6, title:'Village Safari & Final Evening', sub:'Local Culture', desc:'Morning village safari — Kanha Adivasi communities, local crafts. Evening farewell dinner under the stars.'},
+      {day:7, title:'Departure', sub:'Return to Jabalpur', desc:'Early drive to Jabalpur airport for departure.'}
+    ],
+    faqs: [
+      {q:'When is the best time to visit Kanha?', a:'November to May. April and May offer highest tiger sighting chances as tigers come to waterholes.'},
+      {q:'What wildlife can we see besides tigers?', a:'Leopard, wild dog (dhole), sloth bear, barasingha (hard-ground swamp deer), sambar, chital, gaur, and over 300 bird species.'},
+      {q:'Are safaris shared or private?', a:'All safaris are in private jeeps — maximum 6 guests per vehicle with a naturalist guide.'},
+      {q:'Is Kanha open in monsoon?', a:'Kanha closes during monsoon (July 1 – October 14) each year.'}
+    ],
+    related: ['tiger-tour-kanha-bandhavgarh','central-india-tour','best-of-india-wildlife-tour'],
+    bg: ['#062008','#030e04']
+  },
+
+  'birding-and-tigers-tour': {
+    id: 'birding-and-tigers-tour',
+    category: 'wildlife',
+    name: 'Birding & Tigers Tour',
+    duration: '14 Days / 13 Nights',
+    type: 'Wildlife & Birding',
+    price: '₹72,000',
+    season: 'Nov – Mar',
+    places: ['Delhi','Jaipur','Ranthambhore','Bharatpur','Agra','Bandhavgarh'],
+    desc: 'The perfect combination for wildlife lovers — world-class birding at Bharatpur combined with dramatic tiger safaris at Ranthambhore and Bandhavgarh, framed by Rajasthan\'s royal heritage.',
+    highlights: ['Keoladeo Ghana Bird Sanctuary — 380+ species','Ranthambhore tiger safaris','Bandhavgarh tiger & leopard safaris','Amber Fort & Jaipur heritage','Taj Mahal & Fatehpur Sikri','Migratory winter birds November–March','Expert ornithologist guide','Khajuraho temple art'],
+    itinerary: [
+      {day:1, title:'Delhi Arrival', sub:'Welcome', desc:'Arrive Delhi. Hotel and welcome dinner.'},
+      {day:2, title:'Delhi', sub:'Capital Sightseeing', desc:'Red Fort, Jama Masjid, Qutub Minar, bird-watch in Lodi Garden.'},
+      {day:3, title:'Jaipur', sub:'Pink City', desc:'Drive to Jaipur. Chokhi Dhani folk evening.'},
+      {day:4, title:'Jaipur Heritage', sub:'Forts & Palaces', desc:'Amber Fort, City Palace, Jantar Mantar, Hawa Mahal.'},
+      {day:5, title:'Ranthambhore', sub:'Tiger Country', desc:'Drive to Ranthambhore. Afternoon safari.'},
+      {day:6, title:'Ranthambhore Safaris', sub:'Two Safaris', desc:'Morning and evening safaris among dramatic ruins — exceptional tiger encounters.'},
+      {day:7, title:'Bharatpur', sub:'Bird Paradise', desc:'Drive to Keoladeo Ghana. Half-day birding with ornithologist guide.'},
+      {day:8, title:'Full Day Birding', sub:'380+ Species', desc:'Sunrise to sunset in Keoladeo — painted storks, herons, eagles, winter migratory flocks.'},
+      {day:9, title:'Agra', sub:'Taj & Heritage', desc:'Taj Mahal at sunrise, Agra Fort. Drive to Fatehpur Sikri.'},
+      {day:10, title:'Drive to Bandhavgarh', sub:'Central India', desc:'Long drive to Bandhavgarh via Khajuraho.'},
+      {day:11, title:'Khajuraho', sub:'UNESCO Temples', desc:'Morning temple exploration then drive to Bandhavgarh.'},
+      {day:12, title:'Bandhavgarh Safari Day 1', sub:'Dense Tiger Territory', desc:'Two safaris in Bandhavgarh\'s legendary tiger terrain.'},
+      {day:13, title:'Bandhavgarh Safari Day 2', sub:'Deep Core Zone', desc:'Morning safari. Afternoon bird watching around lodge grounds.'},
+      {day:14, title:'Departure', sub:'Fly from Khajuraho', desc:'Transfer to Khajuraho airport. Flight to Delhi for connections.'}
+    ],
+    faqs: [
+      {q:'Is this tour suitable for serious birders?', a:'Absolutely — we arrange specialist ornithologist guides at Bharatpur, and all naturalists have strong bird knowledge.'},
+      {q:'How many bird species can we expect to see?', a:'At Bharatpur alone, 100–200 species per day is realistic in winter. Overall on this tour, 300+ species is achievable.'},
+      {q:'What\'s the minimum age for this tour?', a:'There is no minimum age. Safaris are suitable for all ages and birding is a family-friendly activity.'},
+      {q:'What binoculars do you recommend?', a:'8x42 binoculars are ideal. We have loaner pairs available if needed.'}
+    ],
+    related: ['rajasthan-wildlife-tour','best-of-india-wildlife-tour','kanha-kiplings-country'],
+    bg: ['#061814','#030e08']
+  },
+
+  'corbett-adventure-tour': {
+    id: 'corbett-adventure-tour',
+    category: 'wildlife',
+    name: 'Corbett Adventure Tour',
+    duration: '6 Days / 5 Nights',
+    type: 'Wildlife & Adventure',
+    price: '₹28,000',
+    season: 'Oct – Jun',
+    places: ['Delhi','Jim Corbett National Park','Rishikesh'],
+    desc: 'A short, exhilarating wildlife escape to Jim Corbett — India\'s oldest national park. Tigers, elephants, jungle walks, and the adventure bonus of Rishikesh rafting.',
+    highlights: ['Jim Corbett National Park safari','Elephant safaris in Dhikala zone','Nature walks with forest guide','Village life encounter','Rishikesh rafting option','Himalayan foothills scenery','Corbett Museum & heritage','Luxury jungle resort'],
+    itinerary: [
+      {day:1, title:'Delhi to Corbett', sub:'Foothills Drive', desc:'Morning departure from Delhi. Scenic drive through Haridwar and Himalayan foothills. Arrive Corbett. Evening safari.'},
+      {day:2, title:'Corbett Safari Day 1', sub:'Dhikala Zone', desc:'Early morning elephant safari in Dhikala — the most spectacular zone. Afternoon jeep safari.'},
+      {day:3, title:'Corbett Safari Day 2', sub:'Full Day', desc:'Morning and evening safaris. Look for tigers, elephants, leopards, crocodiles, gharials.'},
+      {day:4, title:'Nature Walk & Village', sub:'Forest & Community', desc:'Guided forest nature walk at dawn. Afternoon village visit — traditional Kumaoni life.'},
+      {day:5, title:'Rishikesh', sub:'Yoga & Adventure', desc:'Drive to Rishikesh. White-water rafting on the Ganges (optional), Laxman Jhula, evening Ganga Aarti at Triveni Ghat.'},
+      {day:6, title:'Return to Delhi', sub:'Departure', desc:'Morning drive back to Delhi. Drop at airport or railway station.'}
+    ],
+    faqs: [
+      {q:'Is Jim Corbett open all year?', a:'Corbett is open Oct–June. The Dhikala zone closes in June. Best tiger sightings are March–June.'},
+      {q:'Are elephant safaris still available?', a:'Elephant safaris are subject to seasonal availability and wildlife authority regulations. Jeep safaris are reliable year-round.'},
+      {q:'Is rafting safe in Rishikesh?', a:'Yes — Rishikesh rafting is well-regulated. Grade 3-4 rapids are thrilling but safe with professional operators.'},
+      {q:'Can this be combined with a Delhi city tour?', a:'Yes — we can add 1-2 days in Delhi at either end of this itinerary.'}
+    ],
+    related: ['kanha-kiplings-country','rajasthan-wildlife-tour','best-of-india-wildlife-tour'],
+    bg: ['#061212','#030a08']
+  },
+
+  'royal-bengal-tiger-tour': {
+    id: 'royal-bengal-tiger-tour',
+    category: 'wildlife',
+    name: 'Royal Bengal Tiger Tour',
+    duration: '7 Days / 6 Nights',
+    type: 'Wildlife & Eco-Tourism',
+    price: '₹38,000',
+    season: 'Oct – Apr',
+    places: ['Kolkata','Sundarbans'],
+    desc: 'Enter the world\'s largest mangrove delta — the mysterious Sundarbans — to search for the legendary Royal Bengal Tiger. Houseboat stays, river safaris, and village life in India\'s most extraordinary eco-system.',
+    highlights: ['Sundarbans UNESCO World Heritage','Houseboat stay on Hooghly tributaries','Watchtower tiger spotting','Mangrove forest boat safaris','Royal Bengal Tiger habitat','Spotted deer & Irrawaddy dolphins','Village life in river islands','Kolkata colonial heritage'],
+    itinerary: [
+      {day:1, title:'Kolkata Arrival', sub:'City of Joy', desc:'Arrive Kolkata. Hotel check-in. Evening exploration of Park Street and Victoria Memorial.'},
+      {day:2, title:'Kolkata Heritage', sub:'Colonial Capital', desc:'Victoria Memorial, Indian Museum, Howrah Bridge, Kumartuli potters\' quarter, Mother Teresa\'s home.'},
+      {day:3, title:'Drive to Sundarbans', sub:'Delta Entry', desc:'Morning drive to Godkhali. Board houseboat and cruise into the Sundarbans delta.'},
+      {day:4, title:'Sundarbans Day 1', sub:'Mangrove Safari', desc:'Full day river safari through mangrove channels. Watchtower visits — scanning for tigers, estuarine crocodiles, spotted deer.'},
+      {day:5, title:'Sundarbans Day 2', sub:'Deep Delta', desc:'Deeper penetration into core zone. Irrawaddy dolphin watching, bird survey, fishing village visits.'},
+      {day:6, title:'Sundarbans & Return', sub:'Island Life', desc:'Final morning safari. Village interaction with the honey hunters (Mawalis). Return to Kolkata.'},
+      {day:7, title:'Kolkata Departure', sub:'Farewell', desc:'Transfer to Kolkata international airport.'}
+    ],
+    faqs: [
+      {q:'Are tiger sightings common in Sundarbans?', a:'Tiger sightings here are rare and special — the tigers are more elusive than in other parks due to the dense mangrove terrain. Tracks, pug marks, and distant sightings are common.'},
+      {q:'What is a houseboat stay like?', a:'Comfortable but rustic — you experience the delta authentically. Meals are fresh fish and Bengali cuisine cooked on board.'},
+      {q:'Is Sundarbans safe to visit?', a:'Yes, all boat safaris are conducted with trained guides and within safety protocols. Human-tiger conflict areas are carefully avoided.'},
+      {q:'When is the best season for Sundarbans?', a:'November to March — cool and dry. Monsoon brings heavy rains and flooding; some areas close.'}
+    ],
+    related: ['best-of-india-wildlife-tour','corbett-adventure-tour','kanha-kiplings-country'],
+    bg: ['#06180e','#030e06']
+  },
+
+  // ══ RAJASTHAN TOURS ══
+  'rajasthan-tour-tiger': {
+    id:'rajasthan-tour-tiger', name:'Rajasthan Tour & Tiger', category:'rajasthan',
+    duration:'14 Days / 13 Nights', type:'Heritage & Wildlife', price:'₹72,000',
+    season:'Oct – Apr', badge:'Bestseller',
+    places:['New Delhi','Agra','Ranthambhore','Jaipur','Udaipur','Jodhpur','Jaisalmer'],
+    desc:'Magical Rajasthan — rich culture, fabulous forts and palaces, camel rides, elephant ride at Amber Fort, tigers at Ranthambhore, and desert camping with folk dances and authentic Rajasthani cuisine.',
+    highlights:['🏰','Fort & palace trail across Rajasthan','🐯','Tiger safari — Ranthambhore','🐪','Camel ride in Jaisalmer Thar desert','🐘','Elephant ride at Amber Fort','⛵','Lake Pichola boat ride, Udaipur'],
+    itinerary:[
+      {day:'Day 01',title:'Arrival New Delhi',desc:'Arrive at Indira Gandhi International Airport. Private transfer to luxury hotel.'},
+      {day:'Day 02',title:'Explore Old & New Delhi',desc:'Chandni Chowk, Jama Masjid, Humayun\'s Tomb, Qutub Minar, India Gate, Lotus Temple.'},
+      {day:'Day 03',title:'Drive to Agra',desc:'Drive to Agra. Visit Agra Fort and witness the magnificent Taj Mahal — most beautiful at sunset.'},
+      {day:'Day 04',title:'Fatehpur Sikri & Ranthambhore',desc:'Morning at Fatehpur Sikri — the abandoned Mughal capital. Drive to Ranthambhore National Park.'},
+      {day:'Day 05',title:'Morning & Evening Tiger Safaris',desc:'Two full jeep safaris in Ranthambhore — tigers among Mughal ruins, three lakes, and dense jungle.'},
+      {day:'Day 06',title:'Safari & Drive to Jaipur',desc:'Early morning safari. Drive to Jaipur — the Pink City — with folk dinner on arrival.'},
+      {day:'Day 07',title:'Amber Fort, City Palace, Jantar Mantar',desc:'Elephant ride up to Amber Fort. City Palace museum. Jantar Mantar UNESCO observatory. Hawa Mahal.'},
+      {day:'Day 08',title:'Drive to Udaipur',desc:'Scenic drive to Udaipur — the City of Lakes. Evening boat ride on Lake Pichola.'},
+      {day:'Day 09',title:'Udaipur Sightseeing',desc:'City Palace museum, Saheliyon Ki Bari garden, Jagdish Temple, evening bazaar walk.'},
+      {day:'Day 10',title:'Ranakpur Temples & Jodhpur',desc:'Visit the stunning Ranakpur Jain marble temples. Continue to Jodhpur — the Blue City.'},
+      {day:'Day 11',title:'Mehrangarh Fort & Jaisalmer',desc:'Mehrangarh Fort visit. Drive to Jaisalmer — the Golden City. Evening at Sam Sand Dunes.'},
+      {day:'Day 12',title:'Jaisalmer Fort & Desert Camp',desc:'Jaisalmer Fort (living fort), Patwon ki Haveli. Camel safari and desert camp with folk music under stars.'},
+      {day:'Day 13',title:'Return to Jodhpur & Delhi',desc:'Drive to Jodhpur airport. Flight to Delhi.'},
+      {day:'Day 14',title:'Delhi & Departure',desc:'Lotus Temple, Dilli Haat craft market, and international departure transfer.'}
+    ],
+    faqs:[{q:'Is camel riding comfortable?',a:'Camel rides are 45–90 minutes at sunset — a highlight for most travelers. The Jaisalmer dunes at golden hour are spectacular.'}],
+    related:['rajasthan-cultural-tour','rajasthan-heritage-tour','history-and-the-wilds'],
+    bg:['#3a1e06','#1a0e04']
+  },
+  'rajasthan-cultural-tour': {
+    id:'rajasthan-cultural-tour', name:'Rajasthan Cultural Tour', category:'rajasthan',
+    duration:'21 Days / 20 Nights', type:'Palace & Cultural Heritage', price:'₹1,08,000',
+    season:'Oct – Apr', badge:'Palace Hotels',
+    places:['New Delhi','Neemrana','Samode','Mandawa','Bikaner','Jaisalmer','Jodhpur','Jaipur','Ranthambhore','Agra'],
+    desc:'Royal Rajasthan at its most immersive — staying in magnificent palace hotels, exploring fresco haveli towns, experiencing tiger safaris and visiting the Taj Mahal.',
+    highlights:['🏰','Exclusive palace hotel stays throughout','🎨','Mandawa fresco havelis','🐪','Jaisalmer desert experience','🐯','Ranthambhore tiger safaris','🕌','Taj Mahal'],
+    itinerary:[
+      {day:'Day 01-02',title:'Delhi Sightseeing',desc:'Arrive and explore Delhi heritage.'},
+      {day:'Day 03-04',title:'Neemrana Fort',desc:'Stay at Neemrana — 15th-century fort palace. Village exploration and zipline.'},
+      {day:'Day 05-06',title:'Samode Palace',desc:'Samode Palace — extraordinary painted palace hotel in Aravalli hills.'},
+      {day:'Day 07-08',title:'Mandawa Fresco Havelis',desc:'Shekhawati\'s painted merchant mansions, village lunch, camel cart rides.'},
+      {day:'Day 09',title:'Bikaner',desc:'Junagarh Fort, camel farm visit, Deshnoke rat temple.'},
+      {day:'Day 10-11',title:'Jaisalmer',desc:'Jaisalmer living fort, Patwon ki Haveli, Sam Sand Dunes camel safari and desert camp.'},
+      {day:'Day 12',title:'Jodhpur',desc:'Mehrangarh Fort, Jaswant Thada, Old City blue lanes.'},
+      {day:'Day 13-14',title:'Udaipur',desc:'City Palace, Lake Pichola boat ride. Heritage hotel stay.'},
+      {day:'Day 15-16',title:'Jaipur',desc:'Amber Fort, City Palace, Jantar Mantar. Chowki Dhani folk evening.'},
+      {day:'Day 17-18',title:'Ranthambhore',desc:'Two days of tiger safaris at Ranthambhore.'},
+      {day:'Day 19-20',title:'Agra',desc:'Fatehpur Sikri and the eternal Taj Mahal.'},
+      {day:'Day 21',title:'Departure',desc:'Return to Delhi for departure.'}
+    ],
+    faqs:[],
+    related:['rajasthan-tour-tiger','rajasthan-heritage-tour','pushkar-fair-tour'],
+    bg:['#2a1606','#140a04']
+  },
+  'pushkar-fair-tour': {
+    id:'pushkar-fair-tour', name:'Rajasthan During Pushkar Fair', category:'rajasthan',
+    duration:'14 Days / 13 Nights', type:'Festival & Heritage', price:'₹75,000',
+    season:'November (Fair Dates)', badge:'Festival',
+    places:['New Delhi','Agra','Jaipur','Pushkar','Udaipur','Jodhpur','Jaisalmer'],
+    desc:'Experience the world-famous Pushkar Camel Fair — camel races, folk performances, sacred lake rituals, the world\'s only Brahma Temple, and the full splendour of Rajasthan.',
+    highlights:['🐪','Pushkar Camel Fair — world\'s largest','🙏','World\'s only Brahma Temple','💧','Sacred Pushkar Lake ritual dip','🏰','Amber Fort & Jaipur','🌅','Jaisalmer desert camp under stars'],
+    itinerary:[
+      {day:'Day 01-02',title:'Delhi Sightseeing',desc:'Delhi heritage tour.'},
+      {day:'Day 03',title:'Agra & Taj Mahal',desc:'Drive to Agra. Taj Mahal and Agra Fort.'},
+      {day:'Day 04-05',title:'Jaipur & Amber Fort',desc:'Drive via Fatehpur Sikri. Amber Fort, City Palace, Jantar Mantar.'},
+      {day:'Day 06-07',title:'Pushkar Fair',desc:'Pushkar Camel Fair — camel races, folk music, Brahma Temple, sacred lake rituals.'},
+      {day:'Day 08-09',title:'Udaipur',desc:'City Palace, Lake Pichola boat ride, Saheliyon Ki Bari.'},
+      {day:'Day 10',title:'Jodhpur & Ranakpur',desc:'Ranakpur Jain temples. Mehrangarh Fort, Jodhpur.'},
+      {day:'Day 11-12',title:'Jaisalmer',desc:'Jaisalmer Fort, desert camp, camel safari at sand dunes.'},
+      {day:'Day 13',title:'Return via Osian & Keechan',desc:'Drive via Osian desert temples and Keechan demoiselle cranes.'},
+      {day:'Day 14',title:'Departure',desc:'Transfer to airport for departure.'}
+    ],
+    faqs:[{q:'When is the fair?',a:'Kartik Purnima — usually mid to late November. We plan this tour around exact fair dates.'}],
+    related:['rajasthan-tour-tiger','rajasthan-cultural-tour','pushkar-fair-package-tour'],
+    bg:['#3a1808','#1a0c06']
+  },
+  'rajasthan-heritage-tour': {
+    id:'rajasthan-heritage-tour', name:"Rajasthan's Heritage", category:'rajasthan',
+    duration:'22 Days / 21 Nights', type:'Deep Heritage', price:'₹1,15,000',
+    season:'Oct – Mid April', badge:'Deep Heritage',
+    places:['Delhi','Neemrana','Samode','Nawalgarh','Bikaner','Jaisalmer','Rohetgarh','Udaipur','Dungarpur','Deogarh','Jaipur','Agra'],
+    desc:'Rajasthan\'s deepest heritage journey — palace hotels throughout, Shekhawati fresco towns, desert landscapes, tribal markets, and royal cities off the usual tourist trail.',
+    highlights:['🏰','Exclusively palace & heritage hotel stays','🎨','Nawalgarh fresco painting town','🐪','Jaisalmer dunes & living fort','🏰','Rohetgarh fort & horse village','🕌','Taj Mahal'],
+    itinerary:[
+      {day:'Day 01-02',title:'Neemrana',desc:'Neemrana Fort Palace — 15th-century restored heritage hotel.'},
+      {day:'Day 03',title:'Samode',desc:'Samode Palace — ornately painted palace hotel.'},
+      {day:'Day 04-05',title:'Nawalgarh',desc:'Shekhawati fresco town — extraordinary outdoor gallery of merchant mansions.'},
+      {day:'Day 06',title:'Bikaner',desc:'Junagarh Fort and camel breeding farm.'},
+      {day:'Day 07-08',title:'Jaisalmer',desc:'Jaisalmer living fort, havelis, sand dune camp.'},
+      {day:'Day 09-10',title:'Rohetgarh',desc:'Rohetgarh Fort — home of the Rohet horse breed. Bishnoi village safari.'},
+      {day:'Day 11-12',title:'Udaipur',desc:'City Palace, Lake Pichola, village boat.'},
+      {day:'Day 13-14',title:'Dungarpur',desc:'Udai Bilas Palace stay. Dungarpur tribal crafts.'},
+      {day:'Day 15-16',title:'Deogarh Mahal',desc:'Deogarh Mahal — romantic hilltop palace. Village walking safari.'},
+      {day:'Day 17-18',title:'Jaipur',desc:'Amber Fort, City Palace, Jantar Mantar. Block printing workshop.'},
+      {day:'Day 19-20',title:'Agra',desc:'Fatehpur Sikri and Taj Mahal.'},
+      {day:'Day 21',title:'Delhi',desc:'Delhi sightseeing.'},
+      {day:'Day 22',title:'Departure',desc:'Departure from Delhi.'}
+    ],
+    faqs:[],
+    related:['rajasthan-cultural-tour','rajasthan-village-tour','rajasthan-tour-tiger'],
+    bg:['#2a1404','#140a02']
+  },
+  'rajasthan-with-goa': {
+    id:'rajasthan-with-goa', name:'Rajasthan Tour with Goa', category:'rajasthan',
+    duration:'15 Days / 14 Nights', type:'Heritage & Beach', price:'₹78,000',
+    season:'Oct – Apr', badge:'Heritage + Beach',
+    places:['New Delhi','Agra','Jaipur','Jodhpur','Udaipur','Mumbai','Goa'],
+    desc:'Rajasthan\'s royal highlights combined with cosmopolitan Mumbai and Goa\'s golden beaches — India\'s most popular combination for international travelers.',
+    highlights:['🏰','Rajasthan palace trail','🕌','Taj Mahal','⛵','Mumbai & Elephanta Caves','🏖️','Goa beach resort stay','🐘','Elephant ride at Amber Fort'],
+    itinerary:[
+      {day:'Day 01-02',title:'Delhi',desc:'Delhi sightseeing.'},
+      {day:'Day 03',title:'Agra',desc:'Taj Mahal and Agra Fort.'},
+      {day:'Day 04-05',title:'Jaipur & Fatehpur Sikri',desc:'Amber Fort, City Palace, Fatehpur Sikri excursion.'},
+      {day:'Day 06-07',title:'Jodhpur & Bishnoi Village',desc:'Mehrangarh Fort. Bishnoi village safari — original conservationists.'},
+      {day:'Day 08-09',title:'Udaipur',desc:'City Palace, Lake Pichola, Saheliyon Ki Bari.'},
+      {day:'Day 10-11',title:'Mumbai',desc:'Gateway of India, Colaba, Elephanta Caves, Bollywood.'},
+      {day:'Day 12-14',title:'Goa Beaches',desc:'Calangute/Baga/Palolem beaches, Old Goa UNESCO churches, Panjim, leisure days.'},
+      {day:'Day 15',title:'Departure',desc:'Fly home from Goa.'}
+    ],
+    faqs:[],
+    related:['rajasthan-tour-tiger','rajasthan-cultural-tour','discover-india'],
+    bg:['#1a1008','#0e0a06']
+  },
+  'rajasthan-village-tour': {
+    id:'rajasthan-village-tour', name:'Rajasthan Village Tour', category:'rajasthan',
+    duration:'16 Days / 15 Nights', type:'Rural & Cultural', price:'₹82,000',
+    season:'Oct – Apr', badge:'Rural Immersion',
+    places:['New Delhi','Mandawa','Bikaner','Khimsar','Nagaur','Kuchaman','Rupnagar','Pushkar','Samode','Neemrana'],
+    desc:'Immersive rural Rajasthan experience — Shekhawati fresco havelis, salt lakes, Bishnoi villages, fort-converted hotels, craft villages, and traditional community experiences.',
+    highlights:['🎨','Shekhawati fresco towns','🏰','Fort-converted boutique hotels','🧵','Traditional craft village visits','🦢','Sambhar Lake bird watching','🐪','Camel village and farm'],
+    itinerary:[
+      {day:'Day 01-02',title:'Delhi',desc:'Delhi orientation and sightseeing.'},
+      {day:'Day 03-04',title:'Mandawa',desc:'Shekhawati fresco havelis, camel cart ride, village lunch.'},
+      {day:'Day 05',title:'Bikaner',desc:'Junagarh Fort, camel breeding farm.'},
+      {day:'Day 06-07',title:'Khimsar & Bishnoi Villages',desc:'Khimsar Fort stay. Bishnoi community — original wildlife conservationists.'},
+      {day:'Day 08',title:'Nagaur Royal Tents',desc:'Nagaur Fort tent stay.'},
+      {day:'Day 09-10',title:'Kuchaman & Sambhar Lake',desc:'Kuchaman Fort. Sambhar Salt Lake — flamingos, pelicans, waders.'},
+      {day:'Day 11',title:'Rupangarh & Tilonia',desc:'Rupangarh Fort. Tilonia craft village — leather, blue pottery, artisan interaction.'},
+      {day:'Day 12',title:'Pushkar',desc:'Sacred Pushkar lake, Brahma Temple, camel market, colourful bazaars.'},
+      {day:'Day 13-14',title:'Samode & Jaipur',desc:'Samode Palace overnight. Jaipur city excursion — Amber Fort.'},
+      {day:'Day 15',title:'Neemrana Fort',desc:'Neemrana 15th-century fort palace stay.'},
+      {day:'Day 16',title:'Departure',desc:'Drive to Delhi for departure.'}
+    ],
+    faqs:[],
+    related:['rajasthan-heritage-tour','rajasthan-cultural-tour','pushkar-fair-tour'],
+    bg:['#221408','#120a04']
+  },
+  'tale-of-beautiful-cities': {
+    id:'tale-of-beautiful-cities', name:'A Tale of Beautiful Cities', category:'rajasthan',
+    duration:'17 Days / 16 Nights', type:'Heritage & Wildlife', price:'₹88,000',
+    season:'Oct – Apr', badge:'City Trail',
+    places:['New Delhi','Agra','Bharatpur','Ranthambhore','Jaipur','Bikaner','Nawalgarh','Samode','Sariska','Neemrana'],
+    desc:'A journey through India\'s most beautiful cities — heritage, tiger reserves, bird sanctuaries, fresco towns and legendary palace hotel stays from Delhi to Neemrana.',
+    highlights:['🕌','Taj Mahal','🐦','Bharatpur UNESCO bird sanctuary','🐯','Ranthambhore tigers','🎨','Nawalgarh frescoes','🏰','Palace hotel stay throughout'],
+    itinerary:[
+      {day:'Day 01-02',title:'Delhi',desc:'Delhi sightseeing.'},
+      {day:'Day 03',title:'Agra',desc:'Taj Mahal and Agra Fort.'},
+      {day:'Day 04',title:'Bharatpur',desc:'UNESCO Keoladeo Bird Sanctuary — 380+ species.'},
+      {day:'Day 05-06',title:'Ranthambhore',desc:'Tiger safaris.'},
+      {day:'Day 07-08',title:'Jaipur',desc:'Amber Fort, City Palace, Jantar Mantar.'},
+      {day:'Day 09',title:'Bikaner',desc:'Junagarh Fort and camel farm.'},
+      {day:'Day 10-11',title:'Nawalgarh',desc:'Shekhawati fresco painted towns.'},
+      {day:'Day 12',title:'Samode Palace',desc:'Exquisite painted palace hotel.'},
+      {day:'Day 13',title:'Sariska',desc:'Sariska Tiger Reserve safari.'},
+      {day:'Day 14-16',title:'Neemrana',desc:'Neemrana Fort Palace stay and exploration.'},
+      {day:'Day 17',title:'Departure',desc:'Drive to Delhi for departure.'}
+    ],
+    faqs:[],
+    related:['rajasthan-cultural-tour','rajasthan-heritage-tour','birding-and-tigers-tour'],
+    bg:['#1a1606','#0e0e04']
+  },
+  'history-and-the-wilds': {
+    id:'history-and-the-wilds', name:'History and the Wilds', category:'rajasthan',
+    duration:'12 Days / 11 Nights', type:'Heritage & Wildlife', price:'₹58,000',
+    season:'Oct – May', badge:'Compact',
+    places:['New Delhi','Kesroli','Sariska','Jaipur','Ranthambhore','Bharatpur','Agra'],
+    desc:'India\'s finest compact blend — heritage forts, fort hotel stays, tiger reserves at Sariska and Ranthambhore, birds at Bharatpur, and the eternal Taj Mahal.',
+    highlights:['🏰','Kesroli & Sariska fort stays','🐯','Tiger safaris — Sariska & Ranthambhore','🐦','Bharatpur bird sanctuary','🕌','Taj Mahal','🛺','Old Delhi rickshaw ride'],
+    itinerary:[
+      {day:'Day 01-02',title:'Delhi',desc:'Delhi exploration and Old Delhi rickshaw ride through Chandni Chowk.'},
+      {day:'Day 03',title:'Kesroli Fort',desc:'Drive to Kesroli — 14th-century fort converted to heritage hotel.'},
+      {day:'Day 04-05',title:'Sariska Tiger Reserve',desc:'Two days safaris at Sariska. Tigers, leopards, jungle cats, hyenas, 200+ birds.'},
+      {day:'Day 06-07',title:'Jaipur',desc:'Amber Fort, City Palace, Jantar Mantar.'},
+      {day:'Day 08-09',title:'Ranthambhore',desc:'Two days of tiger safaris. Evening campfire at jungle resort.'},
+      {day:'Day 10',title:'Bharatpur',desc:'Keoladeo Bird Sanctuary — morning birdwatching.'},
+      {day:'Day 11',title:'Agra',desc:'Taj Mahal at sunrise. Agra Fort.'},
+      {day:'Day 12',title:'Delhi & Departure',desc:'Drive to Delhi. Departure.'}
+    ],
+    faqs:[],
+    related:['rajasthan-tour-tiger','rajasthan-wildlife-tour','tale-of-beautiful-cities'],
+    bg:['#1a1208','#0e0c06']
+  },
+
+  // ══ NORTH INDIA TOURS ══
+  'along-the-ganges': {
+    id: 'along-the-ganges', name: 'Along the Ganges', category: 'north-india',
+    duration: '15 Days / 14 Nights', type: 'Spiritual & Cultural', price: '₹72,000',
+    season: 'Oct – Apr', badge: 'Spiritual',
+    places: ['New Delhi','Haridwar','Rishikesh','Corbett National Park','Nainital','Lucknow','Varanasi','Sarnath','Allahabad'],
+    desc: 'Spiritual and cultural journey across North India covering the holy Ganges river, Himalayan foothills, wildlife, temples, and ancient cities.',
+    highlights: ['🪔','Ganga Aarti at Har Ki Pauri, Haridwar','🧘','Spiritual Rishikesh — yoga capital','🐯','Jim Corbett National Park safari','⛵','Naini Lake boat ride, Nainital','🕌','Kashi Vishwanath Temple, Varanasi','☸️','Sarnath — Buddha\'s first sermon site'],
+    itinerary: [
+      {day:'Day 01',title:'New Delhi — Arrival',desc:'Arrival and exploration of historic monuments of Delhi — Red Fort, Qutub Minar, India Gate, and Humayun\'s Tomb.'},
+      {day:'Day 02',title:'Haridwar — Gateway to the Gods',desc:'Drive to Haridwar, one of India\'s seven holiest cities. Evening Ganga Aarti at Har Ki Pauri — a mesmerizing ritual of fire, chanting and devotion at the sacred ghat.'},
+      {day:'Day 03',title:'Rishikesh — Spiritual Himalayan Town',desc:'Explore the spiritual town of Rishikesh — Laxman Jhula and Ram Jhula suspension bridges, Triveni Ghat, temples, ashrams and the yoga capital of the world.'},
+      {day:'Day 04',title:'Drive to Corbett National Park',desc:'Drive to Jim Corbett National Park. Check-in at jungle resort. Evening folk dance and music programme around the campfire.'},
+      {day:'Day 05',title:'Corbett — Jungle Safari & Village',desc:'Morning and evening jeep safaris in Corbett — tigers, elephants, leopards, deer, crocodiles and rich birdlife. Afternoon village visit experience with local community.'},
+      {day:'Day 06',title:'Nainital — Lake District',desc:'Drive to Nainital, the beautiful lake hill station in the Kumaon Himalayas. Check-in and explore the Mall Road.'},
+      {day:'Day 07',title:'Nainital — Leisure Day',desc:'Leisure day with a boat ride on Naini Lake. Optional visit to Snow View Point, Naina Devi Temple, Tiffin Top, and the famous Nainital Zoo.'},
+      {day:'Day 08',title:'Train to Lucknow',desc:'Train transfer to Lucknow — the city of the Nawabs. Check-in and evening stroll through Hazratganj.'},
+      {day:'Day 09',title:'Lucknow — The City of Nawabs',desc:'Explore Bara Imambara with its magnificent Bhoolbhulaiya (labyrinth), Chota Imambara, Rumi Darwaza, and the vibrant Aminabad Bazaar with its famous Lucknawi chikankari embroidery.'},
+      {day:'Day 10',title:'Allahabad (Prayagraj)',desc:'Drive to Allahabad. Visit the Allahabad Museum, Anand Bhawan and Swaraj Bhawan (Nehru family heritage), Khusro Bagh with its Mughal tombs, and the Triveni Sangam — confluence of the Ganges, Yamuna and mythical Saraswati.'},
+      {day:'Day 11',title:'Allahabad to Varanasi',desc:'Boat ride at Sangam confluence. Drive to Varanasi — the world\'s oldest living city. Evening rickshaw ride through the ancient alleys of the holy city.'},
+      {day:'Day 12',title:'Varanasi — Sacred Temples',desc:'Visit Kashi Vishwanath Temple (one of the twelve Jyotirlinga shrines), Durga Temple, Tulsi Manas Temple, and the extraordinary Vishwanath Gali market. Evening Ganga Aarti at Dashashwamedh Ghat.'},
+      {day:'Day 13',title:'Sarnath — Buddha\'s First Sermon',desc:'Excursion to Sarnath — the Deer Park where the Buddha delivered his first sermon after attaining Enlightenment. Visit Dhamek Stupa, the archaeological museum with its famous Lion Capital, and the Mulagandhakuti Vihara.'},
+      {day:'Day 14',title:'Flight to Delhi',desc:'Morning flight to Delhi. Leisure evening — optional visit to Lodhi Garden or shopping at Connaught Place.'},
+      {day:'Day 15',title:'Departure',desc:'Airport transfer for onward journey. Journey complete.'}
+    ],
+    faqs: [
+      {q:'Is this suitable for spiritual travelers?',a:'Absolutely — this itinerary visits the most important pilgrimage sites of both Hindu and Buddhist traditions in North India.'},
+      {q:'Can the Corbett safari be extended?',a:'Yes, we can add an extra day or two at Corbett. Contact us to customize.'}
+    ],
+    related: ['north-india-tour-with-goa','beautiful-kashmir','himalayas-golden-temple-tour'],
+    bg: ['#1a0e04','#0a0702']
+  },
+
+  'north-india-tour-with-goa': {
+    id: 'north-india-tour-with-goa', name: 'North India Tour with Goa', category: 'north-india',
+    duration: '16 Days / 15 Nights', type: 'Heritage & Beach', price: '₹82,000',
+    season: 'Oct – Mar', badge: 'Heritage + Beach',
+    places: ['New Delhi','Agra','Gwalior','Orchha','Khajuraho','Varanasi','Mumbai','Goa'],
+    desc: 'Heritage, spirituality and tropical beaches combined into one unforgettable Indian journey — from Mughal monuments to the Ganges ghats and Goa\'s golden shores.',
+    highlights: ['🕌','Taj Mahal at sunset','🏰','Gwalior Fort & Jai Vilas Palace','🏛️','Khajuraho UNESCO temples','🪔','Varanasi Ganga Aarti','⛵','Elephanta Caves, Mumbai','🏖️','Goa beaches & colonial heritage'],
+    itinerary: [
+      {day:'Day 01-02',title:'Delhi Sightseeing',desc:'Arrive Delhi. Two days of city exploration: Chandni Chowk, Jama Masjid, Red Fort, Humayun\'s Tomb, Qutub Minar, India Gate, Lotus Temple, and Dilli Haat craft market.'},
+      {day:'Day 03',title:'Agra — Taj Mahal & Red Fort',desc:'Drive to Agra. Visit the magnificent Agra Fort and witness the timeless Taj Mahal at sunset — 17th-century Mughal poetry carved in white marble.'},
+      {day:'Day 04',title:'Gwalior Fort & Palaces',desc:'Drive to Gwalior. Dramatic hilltop Gwalior Fort with its Teli Ka Mandir and Sas Bahu temples. Jai Vilas Palace with its extraordinary twin crystal chandeliers weighing 3.5 tonnes each.'},
+      {day:'Day 05',title:'Orchha Excursion & Khajuraho',desc:'Morning excursion to Orchha — riverside cenotaphs, fort complex, and Ram Raja Temple. Continue to Khajuraho.'},
+      {day:'Day 06-07',title:'Khajuraho Temples',desc:'Two full days at Khajuraho — UNESCO World Heritage temples of the Chandela dynasty. Extraordinary stone sculptures depicting cosmic, spiritual and terrestrial life. Western Group, Eastern Group, and evening Sound & Light show.'},
+      {day:'Day 08-09',title:'Varanasi Spiritual Tour',desc:'Fly/train to Varanasi. Evening Ganga Aarti. Pre-dawn sunrise boat ride on the Ganges. Kashi Vishwanath Temple, ancient alleyways, silk weaving workshop, and Sarnath excursion.'},
+      {day:'Day 10-11',title:'Mumbai — City of Dreams',desc:'Fly to Mumbai. Gateway of India, Colaba bazaar, Victoria Terminus, Malabar Hill, Marine Drive, and the boat excursion to the UNESCO rock-cut Elephanta Caves sculptures.'},
+      {day:'Day 12-15',title:'Goa — Beaches & Leisure',desc:'Fly to Goa. Four days of leisure on beautiful beaches — Baga, Anjuna, Palolem. Old Goa\'s magnificent Baroque churches (UNESCO), Panjim heritage quarter, spice plantation visit, and fresh seafood dinners.'},
+      {day:'Day 16',title:'Departure',desc:'Transfer to Goa airport for onward flight.'}
+    ],
+    faqs: [{q:'Can we skip Mumbai and go directly to Goa?',a:'Yes — we can customize the routing. Some clients fly directly from Varanasi to Goa, saving a day.'}],
+    related: ['along-the-ganges','himalayas-golden-temple-tour','beautiful-kashmir'],
+    bg: ['#1a1006','#0e0802']
+  },
+
+  'himalayas-golden-temple-tour': {
+    id: 'himalayas-golden-temple-tour', name: 'Himalayas & Golden Temple Tour', category: 'north-india',
+    duration: '16 Days / 15 Nights', type: 'Scenic & Spiritual', price: '₹80,000',
+    season: 'Oct – Apr', badge: 'Scenic',
+    places: ['New Delhi','Amritsar','Dharamshala','Manali','Shimla','Chandigarh'],
+    desc: 'Scenic Himalayan landscapes combined with Sikh heritage at the Golden Temple, Tibetan culture in Dharamshala, and the cool elegance of colonial hill stations.',
+    highlights: ['⛩️','Golden Temple — Amritsar, most visited holy site','🇮🇳','Wagah Border ceremony — patriotic spectacle','🧘','McLeod Ganj & Dalai Lama\'s residence','🏔️','Rohtang Pass — gateway to Spiti','🚂','Shimla Toy Train — UNESCO heritage railway','🌸','Kufri — apple orchards and Himalayan views'],
+    itinerary: [
+      {day:'Day 01-02',title:'Delhi Exploration',desc:'Arrive Delhi. Two days covering Chandni Chowk, Red Fort, Jama Masjid, Humayun\'s Tomb, Qutub Minar, and Akshardham Temple.'},
+      {day:'Day 03-04',title:'Amritsar — Golden Temple & Wagah',desc:'Drive/fly to Amritsar. The magnificent Golden Temple (Harmandir Sahib) — the holiest Sikh shrine, surrounded by the sacred Amrit Sarovar lake. Jallianwala Bagh memorial. Evening Wagah Border closing ceremony — extraordinary patriotic spectacle at the India-Pakistan border.'},
+      {day:'Day 05-06',title:'Dharamshala & McLeod Ganj',desc:'Drive to Dharamshala — home of His Holiness the Dalai Lama. McLeod Ganj — Little Lhasa. Namgyal Monastery, Tibet Museum, Norbulingka Institute, street art and Tibetan restaurants. St. John in the Wilderness church. Dal Lake walk.'},
+      {day:'Day 07-08',title:'Manali — Adventure Capital',desc:'Drive to Manali through dramatic Kullu Valley. Hadimba Devi Temple set in a cedar forest, Vashisht hot springs, Manu Temple, and the Tibetan monasteries. Shopping for Kullu shawls.'},
+      {day:'Day 09',title:'Rohtang Pass Excursion',desc:'Day trip to Rohtang Pass (3,978 m) — the gateway to Lahaul-Spiti. Snow, alpine meadows and spectacular views. (Weather and road conditions permitting May–October; alternative Solang Valley in winter)'},
+      {day:'Day 10-11',title:'Shimla — Queen of Hill Stations',desc:'Drive to Shimla via the scenic Jalori Pass route. British colonial-era architecture — Viceregal Lodge, Christ Church, The Mall, Gaiety Theatre. Morning Toy Train from Shimla for the UNESCO heritage railway experience through tunnels and viaducts.'},
+      {day:'Day 12',title:'Kufri',desc:'Day excursion to Kufri — apple orchards, pine forests, and Himalayan National Park. Horse riding and panoramic mountain views.'},
+      {day:'Day 13-14',title:'Toy Train — Shimla to Kalka',desc:'The legendary Shimla-Kalka toy train journey — a UNESCO World Heritage railway crossing 103 tunnels and 864 bridges through breathtaking mountain scenery. Then drive toward Chandigarh.'},
+      {day:'Day 15',title:'Chandigarh',desc:'Explore Le Corbusier\'s masterpiece of urban planning — Rock Garden of Nek Chand (extraordinary sculpture garden made from industrial waste), Sukhna Lake, Rose Garden, and the Capitol Complex.'},
+      {day:'Day 16',title:'Return to Delhi',desc:'Drive or fly to Delhi for departure.'}
+    ],
+    faqs: [{q:'Is Rohtang Pass accessible all year?',a:'Rohtang is open May–November. For winter visits (Dec–April), we substitute with Solang Valley snow activities or adjust the route.'}],
+    related: ['along-the-ganges','north-east-india-tour','north-india-tour-with-goa'],
+    bg: ['#060e1a','#02060e']
+  },
+
+  'north-east-india-tour': {
+    id: 'north-east-india-tour', name: 'North East India Tour', category: 'north-india',
+    duration: '22 Days / 21 Nights', type: 'Wildlife, Culture & Adventure', price: '₹1,10,000',
+    season: 'Oct – Apr', badge: 'Grand Expedition',
+    places: ['Kolkata','Sundarbans','Darjeeling','Gangtok','Bhutan','Jaldapara','Pemayangtse','Thimphu','Paro'],
+    desc: 'Wildlife, Himalayan monasteries, tea gardens, the Sandakphu trek, and the ancient kingdom of Bhutan — India\'s most diverse and least-explored region.',
+    highlights: ['🐯','Sundarbans Royal Bengal Tiger','🚂','Darjeeling Toy Train','🏔️','Sandakphu trekking route','⛩️','Bhutan monasteries & dzongs','🐘','Jaldapara elephant safari','🌸','Sikkim rhododendron forests'],
+    itinerary: [
+      {day:'Day 01-02',title:'Kolkata',desc:'Arrive Kolkata. Victoria Memorial, Howrah Bridge, Dakshineswar Temple, Kalighat, and the vibrant Park Street. Bengali cultural dinner.'},
+      {day:'Day 03-04',title:'Sundarbans Wildlife',desc:'Travel to Sundarbans delta. Houseboat accommodation. Boat safaris through the mangrove channels seeking the Royal Bengal Tiger, saltwater crocodiles, spotted deer, Irrawaddy dolphins, and rare birds.'},
+      {day:'Day 05-06',title:'Darjeeling',desc:'Train and road journey to Darjeeling. Toy Train ride, Tiger Hill sunrise for Kanchenjunga views, Himalayan Mountaineering Institute, Padmaja Naidu Zoological Park, tea garden walk, and Peace Pagoda.'},
+      {day:'Day 07',title:'Sandakphu Trek Start',desc:'Drive to Manebhanjang. Begin the Sandakphu trekking route — the highest point in West Bengal with panoramic views of four of the world\'s five highest peaks.'},
+      {day:'Day 08-09',title:'Sandakphu Trekking',desc:'Trek through rhododendron and oak forests. Tumling, Kalipokhri. Sunrise views from Sandakphu (3,636 m) — Everest, Kanchenjunga, Lhotse and Makalu visible on clear days.'},
+      {day:'Day 10-11',title:'Gangtok — Sikkim',desc:'Drive to Gangtok. Rumtek Monastery, Enchey Monastery, Tashi View Point, Flower Exhibition Centre, cottage industries, orchid sanctuary.'},
+      {day:'Day 12',title:'Jaldapara Elephant Safari',desc:'Drive to Jaldapara Wildlife Sanctuary — morning elephant safari through tall grass and riverine forest. Home to the great one-horned rhinoceros.'},
+      {day:'Day 13',title:'Drive to Bhutan',desc:'Drive to Phuntsholing on the Bhutan border. Cross into Bhutan and proceed to Thimphu via Karbandi Gompa and Simtokha Dzong.'},
+      {day:'Day 14-15',title:'Thimphu — Bhutan\'s Capital',desc:'Explore Thimphu Valley — Tashichho Dzong, National Memorial Chorten, Folk Heritage Museum, Motithang Takin Preserve, traditional markets, and the world\'s only country with no traffic lights.'},
+      {day:'Day 16-17',title:'Paro — Tiger\'s Nest',desc:'Drive to Paro. Afternoon sightseeing: Rinpung Dzong, Kyichu Lhakhang (7th century). Full day excursion to Taktsang Monastery (Tiger\'s Nest) — Bhutan\'s most iconic cliff-side monastery.'},
+      {day:'Day 18-19',title:'Pemayangtse — Sikkim',desc:'Return via Pemayangtse. Visit Pemayangtse Monastery and Rabdantse ruins. Excursion to Khechepalri Lake and Yuksom — Sikkim\'s first capital.'},
+      {day:'Day 20-21',title:'Return to Kolkata',desc:'Scenic drive back toward Bagdogra and flight/train to Kolkata. Final overnight.'},
+      {day:'Day 22',title:'Departure',desc:'Transfer to Kolkata international airport for departure.'}
+    ],
+    faqs: [{q:'Do we need a Bhutan visa?',a:'Yes. Bhutan requires a permit (USD 200/day sustainable development fee). We handle all permit arrangements in advance.'}],
+    related: ['along-the-ganges','himalayas-golden-temple-tour','beautiful-kashmir'],
+    bg: ['#08141e','#040a12']
+  },
+
+  'beautiful-kashmir': {
+    id: 'beautiful-kashmir', name: 'Beautiful Kashmir', category: 'north-india',
+    duration: '9 Days / 8 Nights', type: 'Scenic & Leisure', price: '₹42,000',
+    season: 'Apr – Oct', badge: 'Paradise',
+    places: ['New Delhi','Srinagar','Gulmarg','Pahalgam','Sonmarg'],
+    desc: 'Explore the paradise of Kashmir — jewel-like lakes, Mughal gardens, shikara rides, snow-capped peaks, verdant valleys, and the unforgettable experience of a traditional Kashmiri houseboat.',
+    highlights: ['🛶','Shikara ride on Dal Lake at sunrise','🌺','Mughal Gardens — Shalimar Bagh','🏔️','Gulmarg — ski resort & gondola','🌿','Pahalgam — Lidder Valley meadows','❄️','Sonmarg — Glacier of Gold','🏡','Houseboat accommodation on Dal Lake'],
+    itinerary: [
+      {day:'Day 01',title:'Delhi Sightseeing',desc:'Arrive Delhi. City tour including Red Fort, Jama Masjid, Qutub Minar, India Gate, and Lotus Temple.'},
+      {day:'Day 02',title:'Srinagar — Arrival & Mughal Gardens',desc:'Fly to Srinagar. Transfer to houseboat on Dal Lake. Afternoon visit to Mughal Gardens: Shalimar Bagh (Garden of Love), Nishat Bagh (Garden of Pleasure), and Chashme Shahi (Royal Spring).'},
+      {day:'Day 03',title:'Srinagar — Dal Lake & Old City',desc:'Morning shikara ride on Dal Lake — floating vegetable markets, lotus gardens, and reflections of the Zabarwan Mountains. Afternoon: Shankaracharya Temple, old city bazaars, and Kashmiri handicraft shopping.'},
+      {day:'Day 04',title:'Gulmarg Excursion',desc:'Day trip to Gulmarg (2,730 m) — the "Meadow of Flowers." Gondola ride to Kongdoori (3,080 m) for panoramic Himalayan views. Winter months offer excellent skiing; summer brings wildflowers.'},
+      {day:'Day 05',title:'Pahalgam — Valley of Shepherds',desc:'Drive to Pahalgam along the Lidder River valley. Aru Valley, Betaab Valley (named after the Bollywood film shot here), Baisaran meadows, and the beautiful Chandanwari. Horse riding optional.'},
+      {day:'Day 06',title:'Pahalgam — Leisure',desc:'Leisure day in Pahalgam. Guided nature walks through pine forests, riverside picnic, trout fishing, or pony trek to higher meadows.'},
+      {day:'Day 07',title:'Sonmarg — Glacier of Gold',desc:'Drive to Sonmarg (2,730 m) — "Meadow of Gold." Trekking to Thajiwas Glacier with Zojila Pass views. Wild flowers, streams, and glacial landscape.'},
+      {day:'Day 08',title:'Srinagar — Last Evening',desc:'Return to Srinagar. Final evening shikara ride at sunset. Kashmiri wazwan dinner. Souvenir shopping — pashmina shawls, walnut wood carvings, papier-mâché.'},
+      {day:'Day 09',title:'Departure',desc:'Transfer to Srinagar airport for return flight to Delhi and onward journey.'}
+    ],
+    faqs: [{q:'Is Kashmir safe to travel?',a:'Srinagar and the main tourist areas are well-visited and safe for tourism. We monitor conditions and advise accordingly.'}],
+    related: ['along-the-ganges','himalayas-golden-temple-tour','north-india-tour-with-goa'],
+    bg: ['#04101e','#020810']
+  },
+
+  // ══ SOUTH INDIA TOURS ══
+  'south-india-beach-tour': {
+    id: 'south-india-beach-tour', name: 'South India Beach Tour', category: 'south-india',
+    duration: '15 Days / 14 Nights', type: 'Beach & Wildlife', price: '₹68,000',
+    season: 'Nov – Mar', badge: 'Beach & Nature',
+    places: ['Cochin','Munnar','Vandanmedu','Periyar','Trivandrum','Kovalam','Varkala','Alleppey','Mararikulam'],
+    desc: 'Kerala\'s finest beaches, tea-carpeted hills, cardamom plantations, and the legendary wildlife of Periyar — a leisurely journey through God\'s Own Country.',
+    highlights: ['⛵','Chinese fishing nets — Fort Cochin','🍃','Munnar tea plantations','🌿','Cardamom plantation, Vandanmedu','🐘','Periyar boat safari for wildlife','🏖️','Kovalam & Varkala beaches','🛶','Alleppey backwater houseboat'],
+    itinerary: [
+      {day:'Day 01',title:'Cochin — Arrival',desc:'On arrival at Cochin you will be received with traditional welcome & transferred to your hotel.'},
+      {day:'Day 02',title:'Cochin Sightseeing',desc:'After the leisurely morning move out for the half day city tour visiting Fort Cochin. Afternoon, boat cruise to see the seven islands of Cochin & beautiful sunset at Chinese fishing nets.'},
+      {day:'Day 03',title:'Cochin – Munnar',desc:'Drive straight to Munnar. On arrival check-in your hotel. Afternoon, day free to have a breathtaking views and the fresh air of this enchanting destination.'},
+      {day:'Day 04',title:'Munnar — Tea Plantations',desc:'Morning at leisure. Move out for the half day visit to tea plantations & rest of the day free.'},
+      {day:'Day 05',title:'Munnar – Vandanmedu',desc:'After breakfast, drive to Vandanmedu to see the cardamom plantation & rest of the time free to explore the beauty of this beautiful destination.'},
+      {day:'Day 06',title:'Vandanmedu – Periyar',desc:'Drive to Periyar the tiger reserve. At Periyar Lake enjoy the boat ride for wildlife watching and birding.'},
+      {day:'Day 07',title:'Periyar – Trivandrum – Kovalam',desc:'From here move on to Kovalam. For a day at leisure.'},
+      {day:'Day 08',title:'Kovalam Beach',desc:'Day at your discretion to enjoy the beaches of Kovalam.'},
+      {day:'Day 09',title:'Kovalam',desc:'Day at your discretion to enjoy the beaches of Kovalam.'},
+      {day:'Day 10',title:'Kovalam – Varkala',desc:'After breakfast, drive to Varkala. On arrival check-in your hotel.'},
+      {day:'Day 11',title:'Varkala – Kollam',desc:'Drive to Quilon. On arrival check-in your hotel.'},
+      {day:'Day 12',title:'Kollam – Alleppey',desc:'Drive straight to Alleppey. Evening optional boat cruise to witness the lifestyle of villagers who live near the canals & overnight at hotel.'},
+      {day:'Day 13',title:'Alleppey – Mararikulam',desc:'After the leisurely morning drive to Marari beach. Afternoon, day free to relax on the beach & overnight at hotel.'},
+      {day:'Day 14',title:'Mararikulam – Cochin',desc:'After breakfast, drive to Cochin. On arrival check-in your hotel.'},
+      {day:'Day 15',title:'Cochin — Departure',desc:'At an appropriate time you will be transferred to airport to board the flight for onward Journey. Tour Ends.'}
+    ],
+    faqs: [{q:'Is this suitable for families?',a:'Yes — the itinerary has leisurely pacing, beach stays, and wildlife, making it ideal for families with children.'}],
+    related: ['kerala-tour','golden-triangle-kerala-tour','south-india-cultural-heritage-tour'],
+    bg: ['#041a10','#020e08']
+  },
+
+  'golden-triangle-kerala-tour': {
+    id: 'golden-triangle-kerala-tour', name: 'Golden Triangle & Kerala Tour', category: 'south-india',
+    duration: '15 Days / 14 Nights', type: 'Heritage & Backwaters', price: '₹78,000',
+    season: 'Oct – Mar', badge: 'Heritage + Beach',
+    places: ['New Delhi','Agra','Jaipur','Trivandrum','Kovalam','Kumarakom','Thekkady','Munnar','Cochin'],
+    desc: 'India\'s iconic Golden Triangle combined with Kerala\'s emerald backwaters, spice-scented hills, and sun-kissed beaches in one magnificent journey.',
+    highlights: ['🕌','Taj Mahal','🏰','Jaipur & Amber Fort','⛵','Kerala backwater houseboat','🌿','Thekkady Periyar wildlife','🍃','Munnar tea estates','🏖️','Kovalam beach resort'],
+    itinerary: [
+      {day:'Day 01-02',title:'Delhi Sightseeing',desc:'Arrive Delhi. Old and New Delhi — Chandni Chowk, Jama Masjid, Red Fort, India Gate, Qutub Minar, Lotus Temple.'},
+      {day:'Day 03',title:'Agra — Taj Mahal',desc:'Drive to Agra. Visit Agra Fort and witness the magnificent Taj Mahal at both sunrise and sunset.'},
+      {day:'Day 04-05',title:'Jaipur Exploration',desc:'Drive via Fatehpur Sikri to Jaipur. Amber Fort elephant ride, City Palace, Jantar Mantar, Hawa Mahal, and Jaipur bazaars.'},
+      {day:'Day 06',title:'Fly to Kerala — Kovalam',desc:'Fly from Jaipur/Delhi to Trivandrum. Transfer to Kovalam beach resort — evening beach walk.'},
+      {day:'Day 07-08',title:'Kovalam Beach',desc:'Two days of leisure at Kovalam — Kerala\'s most famous beach. Ayurvedic massage, seafood, and the lighthouse promenade.'},
+      {day:'Day 09',title:'Kerala Houseboat — Backwaters',desc:'Drive to Alleppey. Board your private houseboat for a night on the Kerala backwaters — gliding through palm-fringed canals, watching village life unfold.'},
+      {day:'Day 10',title:'Kumarakom Bird Sanctuary',desc:'Arrive Kumarakom. Visit the Bird Sanctuary — excellent for Indian darters, herons, egrets, cormorants and kingfishers. Luxury resort stay on the lake.'},
+      {day:'Day 11',title:'Thekkady — Periyar Wildlife',desc:'Drive to Thekkady/Periyar. Boat ride on Periyar Lake — elephants, gaur, sambar deer and exceptional birdwatching.'},
+      {day:'Day 12',title:'Munnar — Tea Country',desc:'Drive to Munnar. Tea plantation walk, Eravikulam National Park (home of the Nilgiri Tahr), and the beautiful TATA tea museum.'},
+      {day:'Day 13-14',title:'Cochin Sightseeing',desc:'Drive to Cochin. Fort Cochin heritage walk, Chinese fishing nets, Mattancherry Palace (Dutch Palace), Jewish Synagogue, spice market, and a Kathakali dance performance.'},
+      {day:'Day 15',title:'Departure',desc:'Transfer to Cochin international airport for departure.'}
+    ],
+    faqs: [],
+    related: ['south-india-beach-tour','kerala-tour','the-southern-splendor'],
+    bg: ['#061a0e','#030e06']
+  },
+
+  'the-southern-splendor': {
+    id: 'the-southern-splendor', name: 'The Southern Splendor', category: 'south-india',
+    duration: '18 Days / 17 Nights', type: 'Cultural & Heritage', price: '₹92,000',
+    season: 'Oct – Mar', badge: 'Deep South',
+    places: ['Chennai','Pondicherry','Thanjavur','Madurai','Kodaikanal','Coonoor','Ooty','Madikeri','Mysore','Bangalore'],
+    desc: 'South India\'s greatest cultural sweep — Dravidian temples, French colonial Pondicherry, misty Nilgiri hills, silk cities, and the toy train through coffee-scented Coorg.',
+    highlights: ['⛩️','Brihadeswara Temple — UNESCO, Thanjavur','🕌','Meenakshi Temple — Madurai','🇫🇷','French Quarter — Pondicherry','🚂','Nilgiri Toy Train — UNESCO','🌿','Ooty Botanical Gardens','☕','Madikeri coffee estate, Coorg'],
+    itinerary: [
+      {day:'Day 01-02',title:'Chennai',desc:'Arrive Chennai. Kapaleeshwarar Temple, Fort St. George and Museum, Government Museum (Amaravati Gallery), Marina Beach, and a Bharatanatyam cultural performance.'},
+      {day:'Day 03-04',title:'Pondicherry',desc:'Drive to Pondicherry — the French Quarter with its cobblestone streets, colonial villas, and Aurobindo Ashram. Auroville experimental township. Beautiful beaches and French-Indian cuisine.'},
+      {day:'Day 05-06',title:'Thanjavur — Brihadeswara Temple',desc:'Drive to Thanjavur. Brihadeswara Temple (UNESCO) — 1000-year-old Chola masterpiece with a 66-metre vimana tower carved from a single granite rock. Saraswati Mahal Library and Art Gallery, Tanjore paintings workshop.'},
+      {day:'Day 07-08',title:'Madurai — Temple City',desc:'Drive to Madurai. Meenakshi Amman Temple — one of India\'s greatest religious complexes with 14 gopurams and thousands of sculptures. Gandhi Memorial Museum, Thirumalai Nayak Palace.'},
+      {day:'Day 09-10',title:'Kodaikanal',desc:'Drive to Kodaikanal hill station (2,133 m). Kodai Lake boat ride, Bryant Park, Pillar Rocks, Bear Shola Falls, Coaker\'s Walk and the forested Silent Valley.'},
+      {day:'Day 11',title:'Coonoor Toy Train',desc:'Drive to Coonoor. UNESCO Nilgiri Mountain Railway toy train from Coonoor through tea gardens and mountain tunnels — one of India\'s most spectacular rail journeys.'},
+      {day:'Day 12',title:'Ooty',desc:'Ooty (Udhagamandalam) — the "Queen of Hill Stations." Botanical Gardens, Doddabetta Peak, Ooty Lake, and Toda tribal community visit.'},
+      {day:'Day 13',title:'Drive to Madikeri',desc:'Drive through misty Nilgiris to Madikeri, the heart of Coorg — coffee and spice plantations, Abbey Falls, Raja Seat viewpoint, Omkareshwara Temple.'},
+      {day:'Day 14-15',title:'Mysore',desc:'Drive to Mysore — the "City of Palaces." Amba Vilas (Mysore Palace) lit up on Sunday evenings, Chamundi Hills, Devaraja Market, and silk weaving factory. Brindavan Gardens with musical fountain.'},
+      {day:'Day 16-17',title:'Bangalore',desc:'Drive to Bangalore. Lalbagh Botanical Garden, Tipu Sultan\'s Summer Palace, ISKCON Temple, Ulsoor Lake, vibrant Cubbon Park, and Bangalore\'s famous tech-culture restaurant scene.'},
+      {day:'Day 18',title:'Departure',desc:'Transfer to Bangalore international airport for departure.'}
+    ],
+    faqs: [],
+    related: ['south-india-cultural-heritage-tour','kerala-tour','golden-triangle-kerala-tour'],
+    bg: ['#1a0608','#0e0404']
+  },
+
+  'kerala-tour': {
+    id: 'kerala-tour', name: 'Kerala Tour', category: 'south-india',
+    duration: '14 Days / 13 Nights', type: 'Backwaters & Heritage', price: '₹70,000',
+    season: 'Oct – Mar', badge: "God's Own Country",
+    places: ['Thiruvananthapuram','Kovalam','Alleppey','Kumarakom','Periyar','Munnar','Kochi'],
+    desc: 'Kerala at its most complete — royal capital, beach resort, legendary backwater houseboat, wildlife, tea hills, and the ancient port city of Cochin with Chinese fishing nets.',
+    highlights: ['🏖️','Kovalam beach & Kanyakumari excursion','🛶','Private backwater houseboat overnight','🐘','Kumarakom Bird Sanctuary','🐆','Periyar wildlife boat cruise','🍃','Munnar tea garden walks','🎭','Kathakali classical performance'],
+    itinerary: [
+      {day:'Day 01-02',title:'Thiruvananthapuram & Kovalam',desc:'Arrive Thiruvananthapuram. Padmanabhaswamy Temple, Napier Museum, Kuthiramalika Palace. Transfer to Kovalam beach resort.'},
+      {day:'Day 03',title:'Kovalam & Kanyakumari',desc:'Day excursion to Kanyakumari — India\'s southernmost tip where the Arabian Sea, Bay of Bengal and Indian Ocean converge. Vivekananda Rock Memorial, Thiruvalluvar Statue, and breathtaking sunrise/sunset.'},
+      {day:'Day 04',title:'Kovalam — Beach Leisure',desc:'Leisure day on Kovalam\'s famous lighthouse beach. Ayurvedic massage, swimming, and seafood.'},
+      {day:'Day 05',title:'Drive to Alleppey',desc:'Drive to Alleppey (Alappuzha) — the Venice of the East. Evening boat cruise through the backwater canals.'},
+      {day:'Day 06',title:'Houseboat — Kerala Backwaters',desc:'Board private houseboat. Overnight on the Kerala backwaters — gliding through a network of lakes, canals, rice paddies and palm groves. Traditional Kerala meals served on board.'},
+      {day:'Day 07',title:'Kumarakom',desc:'Arrive Kumarakom on Vembanad Lake. Visit the famous Kumarakom Bird Sanctuary — open-bill storks, little cormorants, Indian shags, herons and many more. Luxury lake resort overnight.'},
+      {day:'Day 08-09',title:'Periyar — Wildlife',desc:'Drive to Thekkady/Periyar Tiger Reserve. Two days of activities: boat ride on Periyar Lake, bamboo rafting, spice plantation walk, elephant interaction, and guided jungle trek.'},
+      {day:'Day 10-11',title:'Munnar — Tea Country',desc:'Drive to Munnar (1,600 m). Tea estate walks, KDHP Tea Museum, Eravikulam National Park for Nilgiri Tahr, Top Station viewpoint, and Attukal Waterfalls.'},
+      {day:'Day 12-13',title:'Kochi — Fort Cochin',desc:'Drive to Kochi. Fort Cochin heritage walk with Chinese fishing nets, Mattancherry Palace (Dutch Palace), Paradesi Synagogue (1568), Jew Town spice bazaar. Evening Kathakali dance-drama performance.'},
+      {day:'Day 14',title:'Departure',desc:'Transfer to Cochin international airport.'}
+    ],
+    faqs: [{q:'Can the houseboat be upgraded to a premium vessel?',a:'Yes — we offer standard, deluxe and luxury air-conditioned houseboats. Premium vessels include sundeck, chef, and butler service.'}],
+    related: ['south-india-beach-tour','golden-triangle-kerala-tour','south-india-cultural-heritage-tour'],
+    bg: ['#051a0a','#020e05']
+  },
+
+  'south-india-cultural-heritage-tour': {
+    id: 'south-india-cultural-heritage-tour', name: 'South India Cultural & Heritage Tour', category: 'south-india',
+    duration: '17 Days / 16 Nights', type: 'Cultural, Heritage & Beaches', price: '₹88,000',
+    season: 'Oct – Mar', badge: 'Culture & Heritage',
+    places: ['Mumbai','Chennai','Pondicherry','Thanjavur','Madurai','Periyar','Kumarakom','Kovalam','Kanyakumari','Thiruvananthapuram'],
+    desc: 'Southern India has always fascinated the world by its rich culture, intact traditions and beautiful ancient temple architecture. A cultural & heritage voyage of South India with Chennai being its first destination, followed by awesome beaches, unique temples with Dravidian architecture, monuments of historical significance, lush backwaters of Kerala, Ayurvedic treatment, and cool Kerala beaches.',
+    highlights: ['⛩️','Ancient Dravidian temples','🛶','Kerala backwaters houseboat','🇫🇷','French colonial Pondicherry','🐘','Periyar wildlife safaris','🏖️','Kerala green beaches','🧴','Authentic Ayurvedic treatment','🌊','Kanyakumari — southernmost India'],
+    itinerary: [
+      {day:'Day 01',title:'Arrival Mumbai',desc:'Arrive Mumbai. Transfer to hotel. Evening at Marine Drive.'},
+      {day:'Day 02',title:'Mumbai Sightseeing',desc:'Gateway of India, Elephanta Caves (UNESCO), Colaba bazaar, Victoria Terminus, and Bollywood glimpse.'},
+      {day:'Day 03',title:'Fly to Chennai',desc:'Fly to Chennai. Kapaleeshwarar Temple, Fort St. George, Marina Beach, and Bharatnatyam performance.'},
+      {day:'Day 04-05',title:'Pondicherry',desc:'Drive to Pondicherry. French Quarter, Auroville, Sri Aurobindo Ashram, Promenade Beach, and the exquisite Tamil-French fusion cuisine.'},
+      {day:'Day 06-07',title:'Thanjavur',desc:'Drive to Thanjavur. Brihadeswara Temple (UNESCO) — 1000-year Chola masterpiece. Tanjore painting workshop and Saraswati Mahal Library.'},
+      {day:'Day 08-09',title:'Madurai',desc:'Drive to Madurai. Meenakshi Amman Temple with its extraordinary 14 painted gopurams. Evening temple corridor puja ceremony.'},
+      {day:'Day 10',title:'Drive to Periyar',desc:'Drive to Periyar/Thekkady. Afternoon spice plantation visit.'},
+      {day:'Day 11',title:'Periyar Wildlife',desc:'Periyar Lake boat cruise for wildlife — elephants, gaur, deer, sambar, and exceptional birdlife. Bamboo rafting option.'},
+      {day:'Day 12',title:'Kumarakom',desc:'Drive to Kumarakom. Kerala backwater houseboat. Village life, coconut groves, and Vembanad Lake sunsets.'},
+      {day:'Day 13',title:'Kovalam — Beach Resort',desc:'Drive to Kovalam. Kerala beach resort arrival. Ayurvedic welcome massage. Evening beach sunset.'},
+      {day:'Day 14-15',title:'Kovalam Beach & Ayurveda',desc:'Two days on Kovalam\'s lighthouse beach. Full Ayurvedic treatment: Abhyanga, Shirodhara, and herbal therapy. Seafood meals.'},
+      {day:'Day 16',title:'Kanyakumari',desc:'Day excursion to Kanyakumari — the southernmost tip of India. Three oceans converge. Vivekananda Rock Memorial, Thiruvalluvar Statue, and the extraordinary confluence sunset.'},
+      {day:'Day 17',title:'Departure',desc:'Transfer to Thiruvananthapuram airport or fly from Cochin for onward journey.'}
+    ],
+    faqs: [],
+    related: ['kerala-tour','the-southern-splendor','south-india-beach-tour'],
+    bg: ['#0a1806','#050e03']
+  },
+
+  // ══ HIMALAYAN TOURS ══
+  'india-nepal-bhutan-tour': {
+    id: 'india-nepal-bhutan-tour', name: 'India, Nepal & Bhutan Tour', category: 'himalayan',
+    duration: '20 Days / 19 Nights', type: 'Multi-Country Expedition', price: '₹1,20,000',
+    season: 'Oct – Apr', badge: 'Grand Expedition',
+    places: ['New Delhi','Agra','Bagdogra','Darjeeling','Martam','Pemayangtse','Gangtok','Jaldapara','Thimphu','Paro','Kathmandu','Chitwan'],
+    desc: 'A magnificent three-country journey through the Taj Mahal, Himalayan monasteries, the kingdom of Bhutan, and the wildlife of Chitwan National Park.',
+    highlights: ['🕌','Taj Mahal — Agra','🏔️','Kanchenjunga sunrise — Tiger Hill','⛩️','Pemayangtse Monastery, Sikkim','🐉','Thimphu — Bhutan\'s capital','🐘','Elephant safari — Chitwan, Nepal','🛕','Swayambhunath & Patan, Kathmandu'],
+    itinerary: [
+      {day:'Day 01',title:'New Delhi — Arrival',desc:'On arrival you will be received by our representative and transferred to your hotel. Overnight stay at hotel.'},
+      {day:'Day 02',title:'Delhi – Agra – Delhi',desc:'Morning transfer to Railway Station to connect Shatabdi Express for Agra. Assistance at the Agra Cantt. Railway Station. Drive to Fatehpur Sikri – also known as Ghost City. Later visit Agra Fort and Taj Mahal. Stay at Taj Mahal till sunset. Evening transfer to Railway Station to connect train for Delhi. Assistance at New Delhi Railway Station and transfer to hotel for overnight.'},
+      {day:'Day 03',title:'Delhi – Bagdogra – Darjeeling',desc:'Morning transfer to airport to connect flight for Bagdogra. Assistance at the airport and proceed to Darjeeling. Direct transfer to hotel and overnight stay.'},
+      {day:'Day 04',title:'Darjeeling',desc:'Morning visit Sumendu Lake, Mirik. Rest of the day free and overnight stay at hotel.'},
+      {day:'Day 05',title:'Darjeeling — Tiger Hill',desc:'Early morning excursion to Tiger Hill to behold the most spectacular sunrise and the Himalayan Mountains with the visit to Ghoom Monastery (YIGA-CHOLING) to see the statue of Maitrya (coming BUDDHA). Rest of the day free. Overnight stay at hotel.'},
+      {day:'Day 06',title:'Darjeeling – Pemayangtse',desc:'After breakfast drive to Pemayangtse. Afternoon visit Pemayangtse Monastery and Rabdantse. Overnight stay at hotel.'},
+      {day:'Day 07',title:'Pemayangtse Excursion',desc:'Full day excursion to Khechepalri Lake/Yuksom/Tashi Ding and back. Overnight stay at hotel.'},
+      {day:'Day 08',title:'Pemayangtse – Martam',desc:'Morning drive to Martam. Rest of the day free and overnight.'},
+      {day:'Day 09',title:'Martam – Gangtok Sightseeing',desc:'Early morning sightseeing to Tashiview Point and the popular Enchey Monastery. Later we will visit the cottage industry in Gangtok. We will also see Tashiling, Market, Orchid Sanctuary, Rumtek Monastery and back to Martam. Overnight stay at hotel.'},
+      {day:'Day 10',title:'Martam — Tshangu Lake',desc:'Full day free for individual activities. OR Excursion to Tshangu Lake and back. (optional) Overnight stay at hotel.'},
+      {day:'Day 11',title:'Gangtok – Jaldapara',desc:'Morning drive to Jaldapara Wildlife Sanctuary. Elephant safari and rhinoceros watching.'},
+      {day:'Day 12',title:'Jaldapara – Thimphu, Bhutan',desc:'Morning drive to Phuntsholing and then proceed to destination at Thimphu via Karbandi Gompa and Simtokha Dzong. Overnight stay is arranged here.'},
+      {day:'Day 13',title:'Thimphu Valley',desc:'Morning visit Thimphu Valley and see all that it has to offer. Overnight stay at hotel.'},
+      {day:'Day 14',title:'Thimphu – Paro',desc:'Morning drive to Paro. On arrival check-in your hotel. Afternoon half day sightseeing tour.'},
+      {day:'Day 15',title:'Paro',desc:'Morning visit Drukgyel Dzong, Kyichu Lhakhang and a traditional Farm House.'},
+      {day:'Day 16',title:'Paro – Kathmandu',desc:'Morning transfer to airport to connect flight for Kathmandu. Assistance at the Tribhuvan International airport and transfer to hotel. Afternoon half day sightseeing tour. Visit Patan City and Swayambhunath Temple.'},
+      {day:'Day 17',title:'Kathmandu – Chitwan',desc:'Morning drive to Chitwan by Greenline Deluxe Coach. Upon arrival direct transfer to hotel. Afternoon jungle activities and Cultural Show.'},
+      {day:'Day 18',title:'Chitwan',desc:'Early morning Elephant Safari and return to hotel for breakfast. Later free time and afternoon Canoeing and Jungle Walk.'},
+      {day:'Day 19',title:'Chitwan – Kathmandu',desc:'Morning transfer to Kathmandu. Rest of the day free for individual activities.'},
+      {day:'Day 20',title:'Departure',desc:'Morning transfer to domestic airport for Mountain Flight. Afternoon transfer to airport to connect flight for onward destination.'}
+    ],
+    faqs: [{q:'Do we need visas for Nepal and Bhutan?',a:'Nepal visa is available on arrival for most nationalities. Bhutan requires a USD 200/day sustainable development fee — we arrange everything in advance.'}],
+    related: ['india-with-nepal-tour','sikkims-best-kanchenjunga-trek','north-east-india-tour'],
+    bg: ['#08101e','#040810']
+  },
+
+  'india-with-nepal-tour': {
+    id: 'india-with-nepal-tour', name: 'India with Nepal Tour', category: 'himalayan',
+    duration: '18 Days / 17 Nights', type: 'Heritage & Himalayan', price: '₹95,000',
+    season: 'Oct – Apr', badge: 'Two Countries',
+    places: ['New Delhi','Jaipur','Ranthambhore','Agra','Gwalior','Khajuraho','Varanasi','Kathmandu','Patan'],
+    desc: 'India\'s cultural and wildlife highlights combined with Nepal\'s Himalayan heritage — from the Taj Mahal to the temples of Kathmandu\'s UNESCO heritage valley.',
+    highlights: ['🏰','Jaipur Royal Heritage','🐯','Ranthambhore Tiger Safari','🕌','Taj Mahal at dawn','🏛️','Khajuraho UNESCO temples','🪔','Varanasi spiritual experience','🛕','Kathmandu & Patan, Nepal'],
+    itinerary: [
+      {day:'Day 01-02',title:'Delhi Exploration',desc:'Arrive Delhi. City exploration: Old Delhi — Chandni Chowk, Jama Masjid, Red Fort. New Delhi — India Gate, Humayun\'s Tomb, Qutub Minar, Lotus Temple.'},
+      {day:'Day 03-04',title:'Jaipur Sightseeing',desc:'Drive to Jaipur. Amber Fort elephant ride, City Palace museum, Jantar Mantar UNESCO observatory, Hawa Mahal, and Jaipur bazaars. Evening folk dinner at Chokhi Dhani.'},
+      {day:'Day 05-06',title:'Ranthambhore Tiger Safaris',desc:'Drive to Ranthambhore. Two full days of tiger safaris in one of India\'s most dramatic settings — Mughal ruins, three lakes and dense jungle. Also leopards, sloth bears, crocodiles.'},
+      {day:'Day 07',title:'Agra — Taj Mahal',desc:'Drive to Agra. Taj Mahal at sunrise and sunset. Agra Fort. Marble inlay workshop visit.'},
+      {day:'Day 08',title:'Fatehpur Sikri',desc:'Morning excursion to Fatehpur Sikri — the abandoned Mughal capital. Buland Darwaza (Gate of Victory), Jodha Bai Palace, Panch Mahal.'},
+      {day:'Day 09',title:'Gwalior Fort',desc:'Drive to Gwalior. Dramatic hilltop Gwalior Fort — Man Singh Palace, Sas Bahu temples, and Teli Ka Mandir. Jai Vilas Palace museum.'},
+      {day:'Day 10-11',title:'Khajuraho Temples',desc:'Drive to Khajuraho via Orchha. Two days exploring the UNESCO Chandela temple complex — extraordinary 10th-century stone sculpture celebrating life, love and the cosmos. Evening Sound & Light show.'},
+      {day:'Day 12-13',title:'Varanasi Spiritual Experience',desc:'Fly/train to Varanasi. Evening Ganga Aarti at Dashashwamedh Ghat. Pre-dawn sunrise boat ride on the Ganges. Kashi Vishwanath Temple. Silk weaving village visit.'},
+      {day:'Day 14',title:'Sarnath Excursion',desc:'Day excursion to Sarnath — the Deer Park where Buddha first taught. Dhamek Stupa, Sarnath Museum with the famous Lion Capital (India\'s national emblem).'},
+      {day:'Day 15-16',title:'Kathmandu, Nepal',desc:'Fly to Kathmandu. Tribhuvan airport. Afternoon: Pashupatinath Temple (Hindu), Boudhanath Stupa (Buddhist, UNESCO), Thamel shopping. Full day: Swayambhunath (Monkey Temple), Durbar Square.'},
+      {day:'Day 17',title:'Patan',desc:'Excursion to Patan (Lalitpur) — extraordinary medieval city with Patan Durbar Square (UNESCO), Krishna Mandir, Hiranya Varna Mahavihar. Patan Museum of traditional Nepalese art.'},
+      {day:'Day 18',title:'Departure',desc:'Transfer to Kathmandu Tribhuvan International Airport for onward flight.'}
+    ],
+    faqs: [],
+    related: ['india-nepal-bhutan-tour','sikkims-best-kanchenjunga-trek','heritage-india-tiger-tour'],
+    bg: ['#0e1420','#070a12']
+  },
+
+  'sikkims-best-kanchenjunga-trek': {
+    id: 'sikkims-best-kanchenjunga-trek', name: "Sikkim's Best — Kanchenjunga Trek", category: 'himalayan',
+    duration: '14 Days / 13 Nights', type: 'Trekking & Adventure', price: '₹75,000',
+    season: 'Oct – Mid April', badge: 'Trekking',
+    places: ['Kolkata','Bagdogra','Gangtok','Yuksom','Bakhim','Dzongri','Thangsing','Chaurithang','Zamlingang','Darjeeling'],
+    desc: 'Trek through Sikkim\'s rhododendron forests to Dzongri, with Kanchenjunga — the world\'s third highest peak — dominating the skyline. A once-in-a-lifetime alpine adventure.',
+    highlights: ['🏔️','Kanchenjunga views from Dzongri','🌸','Rhododendron forests in full bloom','🏕️','Himalayan camping at 4,000+ metres','⛩️','Rumtek Monastery — Sikkim\'s holiest','🚂','Darjeeling Toy Train','🌄','Tiger Hill sunrise over Himalayas'],
+    itinerary: [
+      {day:'Day 01',title:'Kolkata — Arrival',desc:'Arrive Kolkata. Transfer to hotel. Evening briefing on the trek.'},
+      {day:'Day 02',title:'Fly to Bagdogra — Drive to Gangtok',desc:'Morning flight to Bagdogra. Drive through the Teesta valley to Gangtok, Sikkim\'s capital (1,600 m).'},
+      {day:'Day 03',title:'Gangtok Sightseeing',desc:'Rumtek Monastery — seat of the Karmapa, one of the most important monasteries in Tibetan Buddhism. Enchey Monastery, Tashi View Point, Flower Exhibition Centre.'},
+      {day:'Day 04',title:'Gangtok — Yuksom',desc:'Drive to Yuksom (1,780 m) — Sikkim\'s first capital and the trekking base for Kanchenjunga. Visit the coronation site of Sikkim\'s first Chogyal (king).'},
+      {day:'Day 05',title:'Trek: Yuksom → Bakhim',desc:'Trek through dense forests of oak, rhododendron and magnolia to Bakhim (2,740 m). Camping overnight. Excellent bird watching en route.'},
+      {day:'Day 06',title:'Trek: Bakhim → Dzongri',desc:'Steep climb through rhododendron forests to Dzongri (4,020 m). First views of the Kanchenjunga massif. Camp at Dzongri.'},
+      {day:'Day 07',title:'Dzongri Sunrise & Exploration',desc:'Early morning climb to Dzongri Top (4,200 m) for the most breathtaking Himalayan panorama — Kanchenjunga, Kabru, Rathong, Koktang and Pandim all visible on clear days. Day at Dzongri for acclimatization.'},
+      {day:'Day 08',title:'Trek: Dzongri → Thangsing',desc:'Descend through high alpine terrain to Thangsing (3,930 m). Dramatic valley with the Rathong Glacier ahead. Camp overnight.'},
+      {day:'Day 09',title:'Trek: Thangsing → Chaurithang',desc:'Trek to Chaurithang (4,200 m) — close to the Onglathang Glacier. Snow bridge crossings in season. Spectacular high-altitude scenery.'},
+      {day:'Day 10',title:'Trek: Chaurithang → Zamlingang',desc:'Trek to Zamlingang. Views of Kanchenjunga South Face. Gradual descent through boulder fields and glacial moraines.'},
+      {day:'Day 11',title:'Trek: Zamlingang → Bakhim → Yuksom',desc:'Long descent back through the forests to Yuksom. Hot meal and celebration dinner.'},
+      {day:'Day 12',title:'Drive to Darjeeling',desc:'Drive from Yuksom to Darjeeling through scenic tea country. Arrive Darjeeling, check-in hotel.'},
+      {day:'Day 13',title:'Darjeeling — Tiger Hill',desc:'Early morning Tiger Hill excursion for Kanchenjunga sunrise. Tea garden visit, Darjeeling Toy Train ride, Himalayan Mountaineering Institute.'},
+      {day:'Day 14',title:'Departure',desc:'Drive to Bagdogra airport for onward flight.'}
+    ],
+    faqs: [
+      {q:'What fitness level is required?',a:'Moderate to good fitness required. The trek reaches 4,200 m. No technical climbing, but sustained walking on steep mountain paths. Previous trekking experience recommended.'},
+      {q:'What is the best season?',a:'October–November (clear skies, autumn colours) and March–April (rhododendrons in full bloom, Himalayan views). October to Mid-April is by far the best time to visit.'}
+    ],
+    related: ['india-nepal-bhutan-tour','india-with-nepal-tour','north-east-india-tour'],
+    bg: ['#060e1a','#02060e']
+  },
+
+  // ══ ADVENTURE TOURS ══
+  'himalayan-adventure-trekking-tour-packages': {
+    id: 'himalayan-adventure-trekking-tour-packages', name: 'Himalayan Adventure & Trekking Tour', category: 'adventure',
+    duration: 'Custom Duration', type: 'Adventure & Trekking', price: 'On Request',
+    season: 'Oct – Jun', badge: 'Adventure',
+    places: ['Sikkim','Teesta River','Rangit River','Kanchenjunga Trek'],
+    desc: 'Sikkim — a Himalayan wonderland with exotic orchids, forest-trails, and river rafting. Overlooked by Mt. Kanchenjunga, the world\'s third highest peak.',
+    highlights: ['🏔️','Mt. Kanchenjunga — world\'s 3rd highest peak','🌸','Valley of flowers & exotic orchids','🚣','River rafting on Teesta & Rangit','⛩️','Buddhist culture & Tibetan temples','🦋','Alpine wildlife & hot springs','🏕️','Forest trail trekking'],
+    itinerary: [
+      {day:'Overview',title:'Sikkim — Himalayan Wonderland',desc:'Sikkim has been divided into four districts and each district has further been bifurcated into two sub-divisions for administrative purpose. Sikkim state being a part of Himalayas, is hilly having varied elevations. The State is considered a Himalayan wonderland with its lovely views and exotic orchids, and its forest-trails. A virtual Shangrila overlooked by Mt. Kanchenjunga, the world\'s third highest peak, Sikkim is attractive equally for the sightseer, the adventure sports enthusiast and those interested in Buddhism and tibetology.'},
+      {day:'Location',title:'Geography of Sikkim',desc:'Sikkim is a very small hilly state in the Eastern Himalayas, extending approximately 114 Kms from north to south and 64 Kms from east to west, surrounded by vast stretches of Tibetan Plateau in the North, Chumbi Valley of Tibet and the kingdom of Bhutan in the east, Darjeeling district of West Bengal in the south and the kingdom of Nepal in the west. The state being a part of inner ranges of the mountains of Himalayas has no open valley and no plains but varied elevations ranging from 300 to 8583 mtrs above mean sea level consisting of lower hill, middle and higher hills, alpine zones and snow bound land; the highest elevation is the top of Mt. Kangchendzonga.'},
+      {day:'Trekking',title:'Trekking in Sikkim',desc:'The State with its panoramic valley of flowers is a paradise. During springtime the lush meadows abound with delicate wildflowers that carpet the valley floor in a rich riot of colors. A must-see here are the hot springs and the vibrant Sikkimese tribal culture and customs. Beginners as well as experienced adventurers can seek the assistance of the Department of Tourism and travel agents for arranging river-rafting trips.'},
+      {day:'River Rafting',title:'River Rafting in Sikkim',desc:'River rafting enthusiasts have two rivers the Teesta and Rangit gushing through paradise country. The Teesta (also spelt as Tista) experience takes one rafting from Makha down to Sirwani and Sirwani to Rangpo. The Rangit (also spelt as Rangeet) expedition is from Sikip to Nayabazar to Melli.'}
+    ],
+    faqs: [
+      {q:'What adventure activities are available in Sikkim?',a:'Trekking, river rafting, mountain biking, paragliding, and rock climbing are all available. The Teesta and Rangit rivers offer excellent white-water rafting.'},
+      {q:'Do I need special permits for Sikkim?',a:'Yes — inner line permits are required for certain areas. We arrange all necessary permits in advance.'}
+    ],
+    related: ['sikkims-best-kanchenjunga-trek','india-nepal-bhutan-tour','corbett-adventure-tour'],
+    bg: ['#041018','#02080e']
+  },
+
+  // ══ FAIRS & FESTIVALS TOURS ══
+  'pushkar-fair-package-tour': {
+    id: 'pushkar-fair-package-tour', name: 'Pushkar Fair Package Tour', category: 'fairs-festivals',
+    duration: '14 Days / 13 Nights', type: 'Festival & Heritage', price: '₹72,000',
+    season: 'November (Fair Dates: 15–23 Nov)', badge: 'Festival Special',
+    places: ['New Delhi','Agra','Jaipur','Pushkar','Udaipur','Jodhpur','Jaisalmer'],
+    desc: 'Pushkar Fair provides an opportunity to experience the soul of colourful Rajasthan with its people, culture, traditions, clothing, food, and friendly behaviour. The tranquil Pushkar transforms into a spectacular fair ground during Kartik month.',
+    highlights: ['🐪','Pushkar Camel Fair — largest on earth','🙏','World\'s only Brahma Temple','💧','Sacred Pushkar Lake ritual dip','🎭','Camel races & folk performances','🏰','Amber Fort & Jaipur heritage','🌅','Jaisalmer desert camp under stars'],
+    itinerary: [
+      {day:'Day 01',title:'New Delhi — Arrival',desc:'Arrival at the International airport. You will be received by our representative and transferred to the hotel. Rest of the day at leisure.'},
+      {day:'Day 02',title:'New Delhi Sightseeing',desc:'Some interesting places to visit today and some gastronomic specialities — both good introduction to India.'},
+      {day:'Day 03',title:'Agra — Taj Mahal',desc:'Drive straight to Agra after the leisure filled breakfast. On arrival check-in your hotel and move out to see the Agra Fort and the magnificent Taj Mahal during the sunset.'},
+      {day:'Day 04',title:'Drive to Jaipur via Fatehpur Sikri',desc:'After breakfast drive straight to Jaipur — the Pink City of India, en-route visit Fatehpur Sikri. On arrival check-in your hotel. Evening to enjoy the Rajasthani Dinner at Chowki Dhani.'},
+      {day:'Day 05',title:'Jaipur Sightseeing',desc:'In the morning move out for the full day sightseeing and visit the huge Amber Fort on the elephant\'s back, the City Palace and Jantar Mantar.'},
+      {day:'Day 06',title:'Drive to Pushkar',desc:'Drive straight to Pushkar after the leisurely morning. Reach Pushkar in the noon and check-in the hotel/tented accommodation.'},
+      {day:'Day 07',title:'Pushkar Fair Day',desc:'Morning visit to the one and only Brahma Temple in the world and the sacred Pushkar Lake. Rest of the day at your discretion to enjoy the colourful fair at Pushkar.'},
+      {day:'Day 08',title:'Udaipur — City of Lakes',desc:'Morning arrival at Udaipur — known as Venice of the East & City of Lakes. Experience a wonderful boat ride over Lake Pichola in the evening.'},
+      {day:'Day 09',title:'Udaipur Sightseeing',desc:'Sightseeing tour including City Palace and Saheliyon Ki Bari. Evening free to walk through the busy streets.'},
+      {day:'Day 10',title:'Jodhpur via Ranakpur',desc:'Drive straight to Jodhpur — the Blue City. En-route visit Ranakpur Jain Temples. Optional Dinner at Ummaid Bhawan Palace.'},
+      {day:'Day 11',title:'Jaisalmer via Mehrangarh',desc:'Sightseeing of Jodhpur including Mehrangarh Fort. Proceed to Jaisalmer and Sam Sand Dunes. Camel safari and desert camping experience.'},
+      {day:'Day 12',title:'Jaisalmer Fort & Havelis',desc:'Visit Jaisalmer Fort and Havelis with intricate carvings.'},
+      {day:'Day 13',title:'Return via Keechan & Osian',desc:'Drive towards Jodhpur stopping at Keechan (demoiselle cranes) and Osian (ancient desert temples).'},
+      {day:'Day 14',title:'Departure',desc:'Transfer to International airport for onward journey.'}
+    ],
+    faqs: [
+      {q:'When exactly is the Pushkar Fair?',a:'Pushkar Fair falls during Kartik Purnima — usually mid to late November. For 2024 the dates are approximately November 11–19. We plan this tour around exact fair dates each year.'},
+      {q:'What is the accommodation like during the Fair?',a:'We arrange premium tented accommodation at the Fair — comfortable, atmospheric, and close to the fairground. Palace hotel options are also available nearby.'}
+    ],
+    related: ['jaisalmer-desert-festival-tour','rajasthan-tour-tiger','pushkar-fair-tour'],
+    bg: ['#3a1808','#1a0c06']
+  },
+
+  'jaisalmer-desert-festival-tour': {
+    id: 'jaisalmer-desert-festival-tour', name: 'Jaisalmer Desert Festival Tour', category: 'fairs-festivals',
+    duration: '17 Days / 16 Nights', type: 'Festival & Heritage', price: '₹88,000',
+    season: 'February (Desert Festival)', badge: 'Desert Festival',
+    places: ['New Delhi','Jodhpur','Jaisalmer','Udaipur','Dungarpur','Deogarh','Jaipur','Agra'],
+    desc: 'The Jaisalmer Desert Festival is held every February against the magical backdrop of golden sand dunes — Gair dance, fire dancers, turban tying contest, Mr. Desert competition, folk music, and camel races.',
+    highlights: ['🔥','Gair dance & fire dancers','🏆','Mr. Desert competition','🐪','Camel rides on Sam Sand Dunes','🎶','Desert folk music evenings','🏰','Jaisalmer living fort','🕌','Taj Mahal at sunrise'],
+    itinerary: [
+      {day:'Day 01-02',title:'Delhi Arrival & Sightseeing',desc:'Arrive Delhi. Red Fort sound & light show. Historic monuments — Qutub Minar, Humayun\'s Tomb, India Gate, Chandni Chowk. Shopping at Connaught Place.'},
+      {day:'Day 03',title:'Drive to Jodhpur',desc:'Drive to Jodhpur — the Blue City. Mehrangarh Fort — one of India\'s largest and most impressive forts. Jaswant Thada marble cenotaph. Clock Tower market.'},
+      {day:'Day 04-06',title:'Jaisalmer Desert Festival',desc:'Drive to Jaisalmer. Three full days of the Desert Festival — Sam Sand Dunes camping, camel safari at golden hour, Gair dance performances, fire dance shows, turban tying competition, Mr. Desert contest, folk music under the stars, and the extraordinary Jaisalmer Fort illuminated at night.'},
+      {day:'Day 07',title:'Jaisalmer Sightseeing',desc:'Jaisalmer Fort (living fort inhabited for 900 years), Patwon ki Haveli, Salim Singh ki Haveli, Nathmal ji ki Haveli — extraordinary sandstone carvings.'},
+      {day:'Day 08-09',title:'Udaipur',desc:'Drive to Udaipur. City Palace, Lake Pichola boat ride, Saheliyon ki Bari, Jagdish Temple, and the romantic Ambrai Ghat at sunset.'},
+      {day:'Day 10-11',title:'Dungarpur',desc:'Drive to Dungarpur. Udai Bilas Palace stay — a stunning lake palace. Tribal crafts market, Udaisagar Lake, and Juna Mahal.'},
+      {day:'Day 12-13',title:'Deogarh Mahal',desc:'Drive to Deogarh. Deogarh Mahal heritage hotel — a romantic hilltop palace with canopied beds and painted suites. Village safari with local guide.'},
+      {day:'Day 14-15',title:'Jaipur',desc:'Drive to Jaipur. Amber Fort, City Palace, Jantar Mantar. Pink City bazaars — gem polishing, block printing workshops.'},
+      {day:'Day 16',title:'Agra — Taj Mahal',desc:'Drive to Agra. Taj Mahal at sunrise — the most moving moment in India. Agra Fort. Marble inlay craftsmen workshop.'},
+      {day:'Day 17',title:'Return to Delhi & Departure',desc:'Drive to Delhi. Shopping at Connaught Place and Janpath market. International departure.'}
+    ],
+    faqs: [{q:'When exactly is the Jaisalmer Desert Festival?',a:'It is held annually in February, timed with Maha Shivratri (the exact dates vary). We plan this itinerary specifically around the festival dates.'}],
+    related: ['pushkar-fair-package-tour','khajuraho-dance-festival-tour','rajasthan-tour-tiger'],
+    bg: ['#3a1204','#1a0a02']
+  },
+
+  'ellora-festival-tour': {
+    id: 'ellora-festival-tour', name: 'The Ellora Festival Tour', category: 'fairs-festivals',
+    duration: '15 Days / 14 Nights', type: 'Festival, Heritage & Wildlife', price: '₹78,000',
+    season: 'March (Ellora Festival)', badge: 'UNESCO Heritage',
+    places: ['Mumbai','Aurangabad','Udaipur','Chittorgarh','Kota','Ranthambhore','Jaipur','Agra','New Delhi'],
+    desc: 'The Ellora Festival — a spectacular dance and music festival held against the backdrop of UNESCO World Heritage rock-cut cave temples — combined with Rajasthan heritage and tiger safaris.',
+    highlights: ['⛩️','Ellora UNESCO rock-cut caves (34 caves)','🏛️','Ajanta Buddhist cave paintings','🎭','Classical dance festival at Ellora','🏰','Chittorgarh Fort — Rajputana pride','🐯','Ranthambhore tiger safari','🕌','Taj Mahal'],
+    itinerary: [
+      {day:'Day 01-02',title:'Mumbai',desc:'Arrive Mumbai. Gateway of India, Elephanta Caves (UNESCO), Colaba, Victoria Terminus, Marine Drive.'},
+      {day:'Day 03',title:'Aurangabad — Fly',desc:'Fly to Aurangabad. Visit Bibi Ka Maqbara (mini Taj Mahal), Aurangabad Caves, and the city bazaars.'},
+      {day:'Day 04',title:'Ajanta Caves',desc:'Full day at Ajanta Caves (UNESCO) — 30 rock-cut Buddhist cave monuments dating from the 2nd century BC to 480 AD. Extraordinary painted murals depicting the Jataka tales.'},
+      {day:'Day 05',title:'Ellora Festival',desc:'Full day at Ellora — UNESCO World Heritage complex of 34 rock-cut caves (Buddhist, Hindu and Jain). The Ellora Festival: classical dance performances — Bharatanatyam, Kathak, Kuchipudi and Odissi — against the illuminated cave backdrop at dusk.'},
+      {day:'Day 06',title:'Drive to Udaipur',desc:'Drive to Udaipur via the scenic Deccan plateau. Arrive Udaipur — the City of Lakes.'},
+      {day:'Day 07-08',title:'Udaipur Sightseeing',desc:'City Palace (one of the largest palace complexes in Rajasthan), Lake Pichola boat ride, Saheliyon Ki Bari, Jagdish Temple, and Shilpgram crafts village.'},
+      {day:'Day 09',title:'Chittorgarh',desc:'Day trip to Chittorgarh — Rajputana\'s greatest fort. Vijay Stambha (Tower of Victory), Kirti Stambha, Rana Kumbha Palace, Meera Temple. Stories of Padmini, Meera Bai, and Rajput chivalry.'},
+      {day:'Day 10',title:'Kota & Bundi',desc:'Drive via Kota to Bundi — arguably Rajasthan\'s most romantic old city. Taragarh Fort, Bundi Palace with Rajput murals, Nagar Sagar stepwells. Kota Garh Palace and excellent wildlife at Chambal.'},
+      {day:'Day 11-12',title:'Ranthambhore',desc:'Drive to Ranthambhore. Two days of tiger safaris in Ranthambhore National Park — among India\'s most dramatic wildlife settings.'},
+      {day:'Day 13-14',title:'Jaipur',desc:'Drive to Jaipur. Amber Fort, City Palace, Jantar Mantar, and Jaipur bazaars.'},
+      {day:'Day 14',title:'Agra — Taj Mahal',desc:'Drive to Agra. Taj Mahal and Agra Fort. Overnight Agra.'},
+      {day:'Day 15',title:'Delhi & Departure',desc:'Drive to Delhi. Departure transfer.'}
+    ],
+    faqs: [],
+    related: ['khajuraho-dance-festival-tour','pushkar-fair-package-tour','jaisalmer-desert-festival-tour'],
+    bg: ['#1a0e06','#0e0804']
+  },
+
+  'khajuraho-dance-festival-tour': {
+    id: 'khajuraho-dance-festival-tour', name: 'Khajuraho Dance Festival Tour', category: 'fairs-festivals',
+    duration: '12 Days / 11 Nights', type: 'Festival & Heritage', price: '₹62,000',
+    season: 'February–March (Dance Festival)', badge: 'Classical Dance',
+    places: ['New Delhi','Agra','Gwalior','Khajuraho','Varanasi'],
+    desc: 'The Khajuraho Dance Festival — India\'s premier classical dance festival held under the stars against the floodlit Chandela temples — is one of the world\'s most extraordinary cultural experiences.',
+    highlights: ['🎭','Khajuraho Dance Festival — premier classical arts','🕌','Taj Mahal','🏰','Gwalior Fort & Jai Vilas Palace','🏛️','Khajuraho UNESCO temples','🪔','Varanasi Ganga Aarti','⛵','Sunrise boat on the Ganges'],
+    itinerary: [
+      {day:'Day 01-02',title:'Delhi Sightseeing',desc:'Arrive Delhi. Old Delhi: Chandni Chowk, Red Fort, Jama Masjid. New Delhi: India Gate, Humayun\'s Tomb, Qutub Minar, Lotus Temple.'},
+      {day:'Day 03',title:'Agra — Taj Mahal',desc:'Drive to Agra. Visit the Taj Mahal — the eternal symbol of love in white marble. Agra Fort exploration. Marble inlay workshop.'},
+      {day:'Day 04',title:'Gwalior Fort',desc:'Drive to Gwalior. The magnificent Gwalior Fort on a 100-metre sandstone hill. Man Singh Palace, Sas Bahu temples, Teli Ka Mandir. Jai Vilas Palace with its extraordinary crystal chandeliers.'},
+      {day:'Day 05-07',title:'Khajuraho — Temple & Dance Festival',desc:'Drive to Khajuraho — the UNESCO World Heritage site of Chandela dynasty temples. Western Group (most ornate), Eastern Group (Buddhist and Jain temples), Southern Group. Khajuraho Dance Festival evenings: Bharatanatyam, Kathak, Kuchipudi, Manipuri, Odissi, and Sattriya performed by India\'s finest classical artists against the floodlit temple backdrop.'},
+      {day:'Day 08',title:'Khajuraho — Orchha Excursion',desc:'Day trip to Orchha — the riverside Bundelkhand heritage town. Fort complex, Ram Raja Temple, Chattarbhuj Temple, and the Betwa River cenotaphs.'},
+      {day:'Day 09-10',title:'Varanasi — Spiritual India',desc:'Fly/drive to Varanasi. Evening Ganga Aarti. Pre-dawn sunrise boat on the Ganges — the most atmospheric experience in India. Kashi Vishwanath Temple, Durga Temple, Tulsi Manas Temple, and the ancient ghats.'},
+      {day:'Day 11',title:'Sarnath',desc:'Excursion to Sarnath. Dhamek Stupa, Dharmarajika Stupa, Sarnath Museum (Lion Capital, standing Buddha — amongst India\'s finest sculptures).'},
+      {day:'Day 12',title:'Return to Delhi & Departure',desc:'Flight to Delhi. Transfer to international airport for departure.'}
+    ],
+    faqs: [{q:'When exactly is the Khajuraho Dance Festival?',a:'It is held annually in February end to March first week — exact dates vary. We plan this tour around confirmed festival dates each year.'}],
+    related: ['ellora-festival-tour','pushkar-fair-package-tour','heritage-india-tiger-tour'],
+    bg: ['#1e0c06','#0e0604']
+  },
+
+  'hemis-festival-ladakh-tour': {
+    id: 'hemis-festival-ladakh-tour', name: 'Hemis Festival, Ladakh', category: 'fairs-festivals',
+    duration: '14 Days / 13 Nights', type: 'Festival, Trek & Culture', price: '₹85,000',
+    season: 'June–July (Hemis Festival)', badge: 'Himalayan Festival',
+    places: ['New Delhi','Leh','Markha Valley Trek'],
+    desc: 'The Hemis Festival — Ladakh\'s most spectacular Buddhist masked dance festival, held at Hemis Monastery in honour of Guru Padma Sambhav — combined with the legendary Markha Valley trek.',
+    highlights: ['🎭','Hemis Monastery masked dance festival','🏔️','Markha Valley trek — Stok-La to Kongmor-La','⛩️','Hemis Monastery — Ladakh\'s largest','🙏','Guru Padma Sambhav celebrations','🌸','High-altitude flora & summer meadows','🏕️','Himalayan camping under clear night skies'],
+    itinerary: [
+      {day:'Day 01',title:'Delhi Arrival',desc:'Arrive Delhi. Transfer to hotel. Preparation for Ladakh altitude.'},
+      {day:'Day 02',title:'Fly to Leh — Acclimatization',desc:'Early morning flight to Leh (3,500 m). Do NOT exert yourself on arrival day. Acclimatization rest. Afternoon gentle walk to Leh bazaar and old town.'},
+      {day:'Day 03',title:'Leh Sightseeing',desc:'Leh Palace, Thiksey Monastery (resembles Potala Palace, Lhasa), Shey Palace, Namgyal Tsemo Monastery, and Hall of Fame war museum.'},
+      {day:'Day 04',title:'Hemis Festival Day 1',desc:'Transfer to Hemis Monastery — Ladakh\'s largest and most prosperous monastery, 40 km from Leh. Day 1 of the Hemis Festival: spectacular Cham masked dance performances by monks in traditional costumes depicting the life of Guru Padma Sambhav. Monastery treasures revealed.'},
+      {day:'Day 05',title:'Hemis Festival Day 2',desc:'Day 2 of the Hemis Festival. The sacred Thangka (tapestry) of Guru Rinpoche displayed once every 12 years. Continued Cham dance performances, prayer ceremonies, and monastery exploration.'},
+      {day:'Day 06',title:'Trek Start — Spituk to Rumbak',desc:'Drive to Spituk. Trek begins at Stok-La base. Trek to Rumbak village — beautiful Ladakhi stone farmhouses, barley fields, and blue sheep (bharal) on the slopes.'},
+      {day:'Day 07',title:'Trek: Rumbak → Stok-La → Markha',desc:'Cross Stok-La Pass (4,800 m) — panoramic Kanchenjunga and Zanskar views. Descend to Markha village.'},
+      {day:'Day 08',title:'Trek: Markha → Nimaling',desc:'Trek through the stunning Markha Valley — red and gold canyon walls, mani walls, ancient chortens. Ascend to Nimaling high camp (5,100 m) with dramatic Kang Yatze peak views.'},
+      {day:'Day 09',title:'Trek: Nimaling → Kongmor-La → Chokdo',desc:'Cross Kongmor-La (5,150 m) — the highest point of the Markha trek. Descend through wild meadows to Chokdo.'},
+      {day:'Day 10',title:'Trek: Chokdo → Hemis Monastery',desc:'Final trek day descends back to Hemis Monastery — completing the classic Markha Valley loop. The sense of achievement is extraordinary.'},
+      {day:'Day 11',title:'Leh — Rest & Exploration',desc:'Rest day in Leh. Indus Valley excursion: Alchi Monastery (extraordinary 10th-century murals), Likir Monastery.'},
+      {day:'Day 12',title:'Nubra Valley',desc:'Drive over Khardung-La (5,359 m — one of the world\'s highest motorable passes) to Nubra Valley. Hunder sand dunes with Bactrian double-humped camels.'},
+      {day:'Day 13',title:'Return to Leh',desc:'Return to Leh over Khardung-La. Final sunset over Leh Palace.'},
+      {day:'Day 14',title:'Departure',desc:'Transfer to Leh airport for morning flight to Delhi and onward connection.'}
+    ],
+    faqs: [{q:'When exactly is Hemis Festival?',a:'Hemis Festival falls on the 10th day of the Tibetan lunar month — usually late June or early July. We confirm exact dates each year.'}],
+    related: ['sikkims-best-kanchenjunga-trek','india-nepal-bhutan-tour','india-with-nepal-tour'],
+    bg: ['#04081a','#02040e']
+  },
+
+  'puri-rath-yatra-konark-tour': {
+    id: 'puri-rath-yatra-konark-tour', name: 'Puri Rath Yatra / Konark Dance Festival', category: 'fairs-festivals',
+    duration: '8 Days / 7 Nights', type: 'Festival & Spiritual', price: '₹38,000',
+    season: 'June–July (Rath Yatra) / December (Konark)', badge: 'Sacred Festival',
+    places: ['New Delhi','Puri','Bhubaneshwar'],
+    desc: 'Witness Puri\'s legendary Rath Yatra — one of the world\'s oldest and largest religious processions — and the UNESCO Konark Sun Temple, setting for India\'s greatest classical dance festival.',
+    highlights: ['⛩️','Jagannath Temple — Puri (one of four dhams)','🎪','Rath Yatra — largest chariot procession on earth','🏛️','Konark Sun Temple — UNESCO World Heritage','🎭','Konark Dance Festival — classical arts','🏖️','Puri beach on the Bay of Bengal','🛕','Bhubaneshwar — City of Temples'],
+    itinerary: [
+      {day:'Day 01',title:'Delhi Arrival & Departure to Puri',desc:'Arrive Delhi and connect onward flight to Bhubaneshwar. Transfer to Puri by road (60 km).'},
+      {day:'Day 02',title:'Puri — Jagannath Temple & Beach',desc:'Visit the sacred Jagannath Temple — one of the four dhams of Hinduism (non-Hindus may not enter the inner sanctum but can view from the rooftop of the library). Puri beach on the Bay of Bengal. Local fishermen\'s village.'},
+      {day:'Day 03',title:'Rath Yatra — The Sacred Chariot Festival',desc:'The Rath Yatra: three enormous wooden chariots — Nandighosa (Jagannath), Taladhwaja (Balabhadra) and Padmadhwaja (Subhadra) — pulled by thousands of devotees through the Grand Road. One of the world\'s oldest religious celebrations, dating to 12th century. A million+ pilgrims attend.'},
+      {day:'Day 04',title:'Konark — Sun Temple',desc:'Day trip to Konark Sun Temple (UNESCO) — a 13th-century architectural masterpiece in the form of a colossal chariot of the Sun God, with 24 elaborately carved stone wheels and 7 horses. Extraordinary erotic and everyday life sculptures.'},
+      {day:'Day 05',title:'Raghurajpur Artist Village',desc:'Visit Raghurajpur — a heritage crafts village where every family is a traditional artisan: Pattachitra painting, Gotipua dance (acrobatic dance performed by young boys), palm leaf engraving, and stone carving.'},
+      {day:'Day 06',title:'Balighai Beach & Chilika Lake',desc:'Excursion to Balighai beach — quiet, pristine, and bordered by casuarina trees. Visit Chilika Lake — Asia\'s largest brackish water lagoon, home to rare Irrawaddy dolphins and 160+ bird species including flamingos.'},
+      {day:'Day 07',title:'Bhubaneshwar — Temple City',desc:'Drive to Bhubaneshwar — the "City of Temples." Lingaraj Temple (11th century), Mukteshwar Temple (ornate torana gateway), Rajarani Temple, Odisha State Museum, and the Dhauligiri Peace Pagoda (Emperor Ashoka converted to Buddhism here in 261 BC).'},
+      {day:'Day 08',title:'Departure',desc:'Transfer to Bhubaneshwar airport for onward flight.'}
+    ],
+    faqs: [{q:'When is the Rath Yatra?',a:'Rath Yatra falls in June–July on the 2nd day of the bright fortnight of Ashadha (lunar calendar). The Konark Dance Festival is held in December.'}],
+    related: ['pushkar-fair-package-tour','ellora-festival-tour','buddhas-footsteps'],
+    bg: ['#1a0e06','#0e0804']
+  }
+};
